@@ -3,345 +3,1927 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ten DSA practical programs in C++ with copyable source code and easy step-by-step algorithms.">
+<meta name="description" content="Ten DSA practical programs in C++ with original source code, navigation and algorithms.">
 <title>DSA C++ Practicals | 10 Programs</title>
 <style>
 :root{color-scheme:dark;--bg:#0a1020;--panel:#141e33;--line:#2a3955;--text:#edf3ff;--muted:#aab8d0;--accent:#78aaff;--green:#68d6a5}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:radial-gradient(ellipse at top,#142747 0,#0a1020 48%);color:var(--text);font:15px/1.6 system-ui,Segoe UI,Arial,sans-serif}
 .wrap{max-width:1120px;margin:auto;padding:0 20px}header{padding:38px 0 26px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,rgba(29,55,91,.92),rgba(13,22,41,.96))}h1{font-size:clamp(28px,5vw,43px);line-height:1.15;margin:0 0 10px;letter-spacing:-.7px}.subtitle{color:var(--muted);margin:0}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.stat{border:1px solid #405474;background:#172943;padding:6px 11px;border-radius:999px;color:#dce9ff;font-size:13px}
-nav{display:flex;flex-wrap:wrap;gap:9px;padding-top:22px}nav a{color:#e0ebff;text-decoration:none;background:#192b47;border:1px solid #354968;padding:8px 11px;border-radius:9px;font-size:13px;transition:.2s}nav a:hover{background:#28466e;border-color:var(--accent)}main{padding:26px 0 48px}.program{background:linear-gradient(145deg,#17233b,#111a2d);border:1px solid var(--line);border-radius:16px;margin:0 0 22px;overflow:hidden;box-shadow:0 12px 30px #0002}.program-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line)}.number{font-size:11px;letter-spacing:1.4px;color:var(--accent);font-weight:800}.program h2{font-size:20px;line-height:1.3;margin:4px 0 0}.copy-btn{border:0;border-radius:9px;background:var(--accent);color:#071326;font-weight:800;padding:10px 15px;cursor:pointer;white-space:nowrap}.copy-btn:hover{filter:brightness(1.1)}.code-label{padding:10px 20px 0;color:var(--muted);font-size:12px}pre{margin:0;padding:17px 20px 21px;overflow:auto;max-height:610px;background:#080e1a;color:#e5edff;font:13px/1.58 Consolas,Monaco,monospace;tab-size:4}code{font-family:inherit}.algorithm{padding:18px 20px 21px;border-top:1px solid var(--line);background:#101a2c}.algorithm h3{margin:0 0 12px;color:var(--green);font-size:17px}.algorithm ol{margin:0;padding-left:23px}.algorithm li{padding:3px 0 3px 4px;color:#d9e4f7}.section-intro{color:var(--muted);margin:0 0 18px}.toplink{display:inline-block;color:#bcd2ff;text-decoration:none;margin-top:14px;font-size:13px}footer{text-align:center;color:var(--muted);padding:10px 0 35px;font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:9px;padding-top:22px}nav a{color:#e0ebff;text-decoration:none;background:#192b47;border:1px solid #354968;padding:8px 11px;border-radius:9px;font-size:13px;transition:.2s}nav a:hover{background:#28466e;border-color:var(--accent)}main{padding:26px 0 48px}.program{background:linear-gradient(145deg,#17233b,#111a2d);border:1px solid var(--line);border-radius:16px;margin:0 0 22px;overflow:hidden;box-shadow:0 12px 30px #0002}.program-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line)}.number{font-size:11px;letter-spacing:1.4px;color:var(--accent);font-weight:800}.program h2{font-size:20px;line-height:1.3;margin:4px 0 0}.copy-btn{border:0;border-radius:9px;background:var(--accent);color:#071326;font-weight:800;padding:10px 15px;cursor:pointer;white-space:nowrap}.copy-btn:hover{filter:brightness(1.1)}.code-label{padding:10px 20px 0;color:var(--muted);font-size:12px}pre{margin:0;padding:17px 20px 21px;overflow:auto;max-height:650px;background:#080e1a;color:#e5edff;font:13px/1.58 Consolas,Monaco,monospace;tab-size:4}code{font-family:inherit}.algorithm{padding:18px 20px 21px;border-top:1px solid var(--line);background:#101a2c}.algorithm h3{margin:0 0 12px;color:var(--green);font-size:17px}.algorithm ol{margin:0;padding-left:23px}.algorithm li{padding:3px 0 3px 4px;color:#d9e4f7}.toplink{display:inline-block;color:#bcd2ff;text-decoration:none;margin:14px 20px;font-size:13px}footer{text-align:center;color:var(--muted);padding:10px 0 35px;font-size:13px}
 @media(max-width:600px){.wrap{padding:0 13px}.program-head{align-items:flex-start;padding:15px}.program h2{font-size:17px}pre{font-size:12px;padding:14px}.copy-btn{padding:9px 10px;font-size:12px}.algorithm{padding:15px}.stats{gap:7px}}
 </style>
 </head>
 <body>
 <header id="top"><div class="wrap">
 <h1>DSA C++ Practicals</h1>
-<p class="subtitle">Ten practical programs · C++ source code · Easy algorithms for viva and revision</p>
+<p class="subtitle">Ten practical programs · Original C++ source code · Algorithms for viva and revision</p>
 <div class="stats"><span class="stat">10 Programs</span><span class="stat">C++</span><span class="stat">Copy Code</span><span class="stat">Algorithms Included</span></div>
-<nav aria-label="Practical navigation">
-<a href="#program-01">01. Searching and Sorting</a>
-<a href="#program-02">02. Stack – Infix to Postfix and Prefix</a>
-<a href="#program-03">03. Circular Queue</a>
-<a href="#program-04">04. Binary Search Tree Operations</a>
-<a href="#program-05">05. Minimum Spanning Tree – Prim&#x27;s and Kruskal&#x27;s</a>
-<a href="#program-06">06. Heap Sort</a>
-<a href="#program-07">07. Divide and Conquer – Merge Sort</a>
-<a href="#program-08">08. Greedy Algorithm – Fractional Knapsack</a>
-<a href="#program-09">09. String Processing – Naive Pattern Matching</a>
-<a href="#program-10">10. AI Search – Maze Navigation Using BFS and A*</a>
-<a href="#algorithms">All Algorithms</a>
-</nav></div></header>
+<nav aria-label="Practical navigation"><a href="#program-01">01. Searching and Sorting</a><a href="#program-02">02. Stack (Infix to Postfix and Prefix)</a><a href="#program-03">03. Circular Queue</a><a href="#program-04">04. Binary Search Tree</a><a href="#program-05">05. Minimum Spanning Tree</a><a href="#program-06">06. Heap Sort</a><a href="#program-07">07. Divide and Conquer (Merge Sort)</a><a href="#program-08">08. Greedy Algorithm (Fractional Knapsack)</a><a href="#program-09">09. String Processing: Naive Pattern Matching</a><a href="#program-10">10. AI Search Algorithm (BFS and A*)</a><a href="#algorithms">All Algorithms</a></nav></div></header>
 <main class="wrap">
 <section class="program" id="program-01">
-<div class="program-head">
-<div><span class="number">PRACTICAL 01</span><h2>Searching and Sorting</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-01',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 01</span><h2>Searching and Sorting</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-01',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-01">#include &lt;iostream&gt;
 #include &lt;cstring&gt;
+#include &lt;cstdlib&gt;
 #include &lt;algorithm&gt;
+
 using namespace std;
-struct Student { int id; char name[50]; float cgpa; };
-Student students[100]; int studentCount = 0;
+
+struct Student {
+    int id;
+    char name[50];
+    float cgpa;
+};
+
+Student* students = nullptr;
+int studentCount = 0;
+
 void addStudent() {
-    if (studentCount == 100) { cout &lt;&lt; &quot;List is full.\\n&quot;; return; }
-    cout &lt;&lt; &quot;Enter ID, name and CGPA: &quot;;
-    cin &gt;&gt; students[studentCount].id &gt;&gt; ws;
+    Student* temp = (Student*) realloc(students, (studentCount + 1) * sizeof(Student));
+    if (!temp) {
+        cout &lt;&lt; &quot;Memory allocation failed!&quot; &lt;&lt; endl;
+        return;
+    }
+    students = temp;
+
+    cout &lt;&lt; &quot;\nEnter ID: &quot;;
+    cin &gt;&gt; students[studentCount].id;
+    cout &lt;&lt; &quot;Enter Name: &quot;;
+    cin.ignore();
     cin.getline(students[studentCount].name, 50);
-    cin &gt;&gt; students[studentCount].cgpa; studentCount++;
+    cout &lt;&lt; &quot;Enter CGPA: &quot;;
+    cin &gt;&gt; students[studentCount].cgpa;
+
+    studentCount++;
+    cout &lt;&lt; &quot;Student added successfully!\n&quot;;
 }
-void display() {
-    for (int i=0;i&lt;studentCount;i++) cout &lt;&lt; students[i].id &lt;&lt; &quot;  &quot; &lt;&lt; students[i].name &lt;&lt; &quot;  &quot; &lt;&lt; students[i].cgpa &lt;&lt; &#x27;\\n&#x27;;
+
+int linearSearch(int id) {
+    for (int i = 0; i &lt; studentCount; ++i) {
+        if (students[i].id == id)
+            return i;
+    }
+    return -1;
 }
-void linearSearch(int key) {
-    for (int i=0;i&lt;studentCount;i++) if (students[i].id==key) { cout &lt;&lt; &quot;Found: &quot; &lt;&lt; students[i].name &lt;&lt; &#x27;\\n&#x27;; return; }
-    cout &lt;&lt; &quot;Student not found\\n&quot;;
+
+int binarySearch(int id) {
+    int left = 0, right = studentCount - 1;
+    while (left &lt;= right) {
+        int mid = (left + right) / 2;
+        if (students[mid].id == id)
+            return mid;
+        else if (students[mid].id &lt; id)
+            left = mid + 1;
+        else
+            right = mid - 1;
+    }
+    return -1;
 }
-void binarySearch(int key) {
-    sort(students, students+studentCount, [](Student a, Student b){return a.id&lt;b.id;});
-    int l=0, r=studentCount-1;
-    while(l&lt;=r) { int m=l+(r-l)/2; if(students[m].id==key){cout&lt;&lt;&quot;Found: &quot;&lt;&lt;students[m].name&lt;&lt;&#x27;\\n&#x27;;return;} if(students[m].id&lt;key)l=m+1;else r=m-1; }
-    cout &lt;&lt; &quot;Student not found\\n&quot;;
+
+void bubbleSortByCGPA(bool ascending = true) {
+    for (int i = 0; i &lt; studentCount - 1; ++i) {
+        for (int j = 0; j &lt; studentCount - i - 1; ++j) {
+            if ((ascending &amp;&amp; students[j].cgpa &gt; students[j + 1].cgpa) ||
+                (!ascending &amp;&amp; students[j].cgpa &lt; students[j + 1].cgpa)) {
+                swap(students[j], students[j + 1]);
+            }
+        }
+    }
 }
-void bubbleSortCGPA() {
-    for(int i=0;i&lt;studentCount-1;i++) for(int j=0;j&lt;studentCount-i-1;j++) if(students[j].cgpa&gt;students[j+1].cgpa) swap(students[j],students[j+1]);
+
+void selectionSortByName() {
+    for (int i = 0; i &lt; studentCount - 1; ++i) {
+        int minIdx = i;
+        for (int j = i + 1; j &lt; studentCount; ++j) {
+            if (strcmp(students[j].name, students[minIdx].name) &lt; 0) {
+                minIdx = j;
+            }
+        }
+        if (minIdx != i) {
+            swap(students[i], students[minIdx]);
+        }
+    }
 }
-void selectionSortName() {
-    for(int i=0;i&lt;studentCount-1;i++){int mn=i;for(int j=i+1;j&lt;studentCount;j++)if(strcmp(students[j].name,students[mn].name)&lt;0)mn=j;swap(students[i],students[mn]);}
+
+void displayAll() {
+    if (studentCount == 0) {
+        cout &lt;&lt; &quot;\nNo records found.\n&quot;;
+        return;
+    }
+    cout &lt;&lt; &quot;\n--- Student Records ---\n&quot;;
+    for (int i = 0; i &lt; studentCount; ++i) {
+        cout &lt;&lt; &quot;ID: &quot; &lt;&lt; students[i].id 
+             &lt;&lt; &quot;, Name: &quot; &lt;&lt; students[i].name 
+             &lt;&lt; &quot;, CGPA: &quot; &lt;&lt; students[i].cgpa &lt;&lt; endl;
+    }
 }
-int main(){int ch,key;do{cout&lt;&lt;&quot;\\n1.Add 2.Display 3.Linear Search 4.Binary Search 5.Sort CGPA 6.Sort Name 0.Exit\\nChoice: &quot;;cin&gt;&gt;ch;
- switch(ch){case 1:addStudent();break;case 2:display();break;case 3:cout&lt;&lt;&quot;ID: &quot;;cin&gt;&gt;key;linearSearch(key);break;case 4:cout&lt;&lt;&quot;ID: &quot;;cin&gt;&gt;key;binarySearch(key);break;case 5:bubbleSortCGPA();display();break;case 6:selectionSortName();display();break;}}
- while(ch!=0);return 0;}</code></pre>
+
+void searchAnalysis(int id) {
+    cout &lt;&lt; &quot;\n[Linear Search - Unsorted] &quot;;
+    int lin = linearSearch(id);
+    if (lin != -1)
+        cout &lt;&lt; &quot;Found at index &quot; &lt;&lt; lin &lt;&lt; &quot;: &quot; &lt;&lt; students[lin].name &lt;&lt; endl;
+    else
+        cout &lt;&lt; &quot;Not Found\n&quot;;
+
+    sort(students, students + studentCount, [](const Student&amp; a, const Student&amp; b) {
+        return a.id &lt; b.id;
+    });
+
+    cout &lt;&lt; &quot;[Binary Search - After Sorting by ID] &quot;;
+    int bin = binarySearch(id);
+    if (bin != -1)
+        cout &lt;&lt; &quot;Found at index &quot; &lt;&lt; bin &lt;&lt; &quot;: &quot; &lt;&lt; students[bin].name &lt;&lt; endl;
+    else
+        cout &lt;&lt; &quot;Not Found\n&quot;;
+}
+
+int main() {
+    int choice, searchId;
+
+    while (true) {
+        cout &lt;&lt; &quot;\nMenu:\n&quot;;
+        cout &lt;&lt; &quot;1. Add Student\n&quot;;
+        cout &lt;&lt; &quot;2. Display All Students\n&quot;;
+        cout &lt;&lt; &quot;3. Linear &amp; Binary Search by ID\n&quot;;
+        cout &lt;&lt; &quot;4. Sort by CGPA (Bubble Sort)\n&quot;;
+        cout &lt;&lt; &quot;5. Sort by Name (Selection Sort)\n&quot;;
+        cout &lt;&lt; &quot;6. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter choice: &quot;;
+        cin &gt;&gt; choice;
+
+        switch (choice) {
+            case 1:
+                addStudent();
+                break;
+            case 2:
+                displayAll();
+                break;
+            case 3:
+                cout &lt;&lt; &quot;Enter ID to search: &quot;;
+                cin &gt;&gt; searchId;
+                searchAnalysis(searchId);
+                break;
+            case 4:
+                bubbleSortByCGPA();
+                cout &lt;&lt; &quot;Sorted by CGPA (Ascending).\n&quot;;
+                break;
+            case 5:
+                selectionSortByName();
+                cout &lt;&lt; &quot;Sorted by Name (Alphabetically).\n&quot;;
+                break;
+            case 6:
+                free(students);
+                cout &lt;&lt; &quot;Exiting...\n&quot;;
+                return 0;
+            default:
+                cout &lt;&lt; &quot;Invalid choice.\n&quot;;
+        }
+    }
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – Searching and Sorting</h3><ol><li>Start.</li><li>Add student records containing ID, name and CGPA.</li><li>Use Linear Search to check each student ID one by one.</li><li>Sort student records by ID, then apply Binary Search by repeatedly dividing the search range into half.</li><li>Apply Bubble Sort to arrange students by CGPA.</li><li>Apply Selection Sort to arrange student names alphabetically.</li><li>Display the required records and stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-02">
-<div class="program-head">
-<div><span class="number">PRACTICAL 02</span><h2>Stack – Infix to Postfix and Prefix</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-02',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 02</span><h2>Stack (Infix to Postfix and Prefix)</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-02',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-02">#include &lt;iostream&gt;
-#include &lt;stack&gt;
-#include &lt;algorithm&gt;
+#include &lt;string&gt;
 #include &lt;cctype&gt;
+#include &lt;algorithm&gt;
+
 using namespace std;
-int prec(char c){if(c==&#x27;^&#x27;)return 3;if(c==&#x27;*&#x27;||c==&#x27;/&#x27;)return 2;if(c==&#x27;+&#x27;||c==&#x27;-&#x27;)return 1;return 0;}
-bool rightAssoc(char c){return c==&#x27;^&#x27;;}
-string toPostfix(const string&amp; s){stack&lt;char&gt; st;string out;
- for(char c:s){if(isalnum((unsigned char)c))out+=c;else if(c==&#x27;(&#x27;)st.push(c);else if(c==&#x27;)&#x27;){while(!st.empty()&amp;&amp;st.top()!=&#x27;(&#x27;){out+=st.top();st.pop();}if(!st.empty())st.pop();}
- else if(c==&#x27;+&#x27;||c==&#x27;-&#x27;||c==&#x27;*&#x27;||c==&#x27;/&#x27;||c==&#x27;^&#x27;){while(!st.empty()&amp;&amp;st.top()!=&#x27;(&#x27;&amp;&amp;(prec(st.top())&gt;prec(c)||(prec(st.top())==prec(c)&amp;&amp;!rightAssoc(c)))){out+=st.top();st.pop();}st.push(c);}}
- while(!st.empty()){if(st.top()!=&#x27;(&#x27;)out+=st.top();st.pop();}return out;}
-string toPrefix(string s){reverse(s.begin(),s.end());for(char &amp;c:s){if(c==&#x27;(&#x27;)c=&#x27;)&#x27;;else if(c==&#x27;)&#x27;)c=&#x27;(&#x27;;}
- string p=toPostfix(s);reverse(p.begin(),p.end());return p;}
-int main(){string exp;cout&lt;&lt;&quot;Enter infix expression (single-letter/digit operands): &quot;;cin&gt;&gt;exp;cout&lt;&lt;&quot;Postfix: &quot;&lt;&lt;toPostfix(exp)&lt;&lt;&#x27;\\n&#x27;;cout&lt;&lt;&quot;Prefix: &quot;&lt;&lt;toPrefix(exp)&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+
+struct Node {
+    char data;
+    Node* next;
+    Node(char d) : data(d), next(nullptr) {}
+};
+
+class Stack {
+private:
+    Node* top;
+
+public:
+    Stack() : top(nullptr) {}
+
+    ~Stack() {
+        while (!isEmpty()) {
+            pop();
+        }
+    }
+
+    void push(char x) {
+        Node* newNode = new Node(x);
+        newNode-&gt;next = top;
+        top = newNode;
+    }
+
+    char pop() {
+        if (isEmpty()) {
+            cout &lt;&lt; &quot;Stack Underflow\n&quot;;
+            return &#x27;\0&#x27;;
+        }
+        Node* temp = top;
+        char val = top-&gt;data;
+        top = top-&gt;next;
+        delete temp;
+        return val;
+    }
+
+    char peek() {
+        if (isEmpty()) return &#x27;\0&#x27;;
+        return top-&gt;data;
+    }
+
+    bool isEmpty() {
+        return top == nullptr;
+    }
+};
+
+int precedence(char op) {
+    if (op == &#x27;^&#x27;) return 3;
+    if (op == &#x27;*&#x27; || op == &#x27;/&#x27;) return 2;
+    if (op == &#x27;+&#x27; || op == &#x27;-&#x27;) return 1;
+    return 0;
+}
+
+bool isOperator(char c) {
+    return (c == &#x27;+&#x27; || c == &#x27;-&#x27; || c == &#x27;*&#x27; || c == &#x27;/&#x27; || c == &#x27;^&#x27;);
+}
+
+string infixToPostfix(string infix) {
+    Stack st;
+    string postfix = &quot;&quot;;
+
+    for (char c : infix) {
+        if (isalnum(c)) {
+            postfix += c;
+        } else if (c == &#x27;(&#x27;) {
+            st.push(c);
+        } else if (c == &#x27;)&#x27;) {
+            while (!st.isEmpty() &amp;&amp; st.peek() != &#x27;(&#x27;) {
+                postfix += st.pop();
+            }
+            st.pop();
+        } else if (isOperator(c)) {
+            while (!st.isEmpty() &amp;&amp; precedence(st.peek()) &gt;= precedence(c)) {
+                postfix += st.pop();
+            }
+            st.push(c);
+        }
+    }
+
+    while (!st.isEmpty()) {
+        postfix += st.pop();
+    }
+
+    return postfix;
+}
+
+string infixToPrefix(string infix) {
+    reverse(infix.begin(), infix.end());
+
+    for (int i = 0; i &lt; (int)infix.length(); i++) {
+        if (infix[i] == &#x27;(&#x27;) {
+            infix[i] = &#x27;)&#x27;;
+        } else if (infix[i] == &#x27;)&#x27;) {
+            infix[i] = &#x27;(&#x27;;
+        }
+    }
+
+    string postfix = infixToPostfix(infix);
+
+    reverse(postfix.begin(), postfix.end());
+    return postfix;
+}
+
+int main() {
+    string infix;
+    cout &lt;&lt; &quot;Enter an infix expression: &quot;;
+    cin &gt;&gt; infix;
+
+    string postfix = infixToPostfix(infix);
+    string prefix = infixToPrefix(infix);
+
+    cout &lt;&lt; &quot;Infix: &quot; &lt;&lt; infix &lt;&lt; endl;
+    cout &lt;&lt; &quot;Postfix: &quot; &lt;&lt; postfix &lt;&lt; endl;
+    cout &lt;&lt; &quot;Prefix: &quot; &lt;&lt; prefix &lt;&lt; endl;
+
+    return 0;
+}
+// (A+B)*(C-D)</code></pre>
+<div class="algorithm"><h3>Algorithm – Stack: Infix to Postfix and Prefix</h3><ol><li>Start.</li><li>Read the infix expression.</li><li>Scan the expression from left to right and send operands directly to the output.</li><li>Push opening brackets onto the stack; when a closing bracket appears, pop operators until the opening bracket is found.</li><li>For operators, compare precedence with the stack top and pop higher or equal precedence operators before pushing the current operator.</li><li>Pop the remaining operators to obtain postfix notation.</li><li>Reverse the infix expression, interchange brackets, convert it to postfix, and reverse the result to obtain prefix notation.</li><li>Display infix, postfix and prefix expressions. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-03">
-<div class="program-head">
-<div><span class="number">PRACTICAL 03</span><h2>Circular Queue</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-03',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 03</span><h2>Circular Queue</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-03',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-03">#include &lt;iostream&gt;
 using namespace std;
-const int SIZE=5;
-class CircularQueue{int q[SIZE],front,rear,count;
-public:CircularQueue():front(0),rear(-1),count(0){}
- bool isEmpty(){return count==0;} bool isFull(){return count==SIZE;}
- void enqueue(int x){if(isFull()){cout&lt;&lt;&quot;Queue is full\\n&quot;;return;}rear=(rear+1)%SIZE;q[rear]=x;count++;cout&lt;&lt;x&lt;&lt;&quot; inserted\\n&quot;;}
- void dequeue(){if(isEmpty()){cout&lt;&lt;&quot;Queue is empty\\n&quot;;return;}cout&lt;&lt;q[front]&lt;&lt;&quot; removed\\n&quot;;front=(front+1)%SIZE;count--;}
- void peek(){if(isEmpty())cout&lt;&lt;&quot;Queue is empty\\n&quot;;else cout&lt;&lt;&quot;Front: &quot;&lt;&lt;q[front]&lt;&lt;&#x27;\\n&#x27;;}
- void display(){if(isEmpty()){cout&lt;&lt;&quot;Queue is empty\\n&quot;;return;}for(int i=0;i&lt;count;i++)cout&lt;&lt;q[(front+i)%SIZE]&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}
+
+#define SIZE 5
+
+class CircularQueue {
+private:
+    int arr[SIZE];
+    int front, rear;
+
+public:
+    CircularQueue() {
+        front = -1;
+        rear = -1;
+    }
+
+    bool isFull() {
+        return ((front == 0 &amp;&amp; rear == SIZE - 1) || (rear + 1) % SIZE == front);
+    }
+
+    bool isEmpty() {
+        return (front == -1);
+    }
+
+    void enqueue(int value) {
+        if (isFull()) {
+            cout &lt;&lt; &quot;Queue is Full (Overflow)\n&quot;;
+            return;
+        }
+
+        if (front == -1) {
+            front = 0;
+        }
+        rear = (rear + 1) % SIZE;
+        arr[rear] = value;
+        cout &lt;&lt; value &lt;&lt; &quot; inserted into queue\n&quot;;
+    }
+
+    void dequeue() {
+        if (isEmpty()) {
+            cout &lt;&lt; &quot;Queue is Empty (Underflow)\n&quot;;
+            return;
+        }
+
+        int data = arr[front];
+        if (front == rear) {
+            front = rear = -1;
+        } else {
+            front = (front + 1) % SIZE;
+        }
+        cout &lt;&lt; data &lt;&lt; &quot; deleted from queue\n&quot;;
+    }
+
+    void display() {
+        if (isEmpty()) {
+            cout &lt;&lt; &quot;Queue is Empty\n&quot;;
+            return;
+        }
+
+        cout &lt;&lt; &quot;Queue elements: &quot;;
+        int i = front;
+        while (true) {
+            cout &lt;&lt; arr[i] &lt;&lt; &quot; &quot;;
+            if (i == rear) break;
+            i = (i + 1) % SIZE;
+        }
+        cout &lt;&lt; endl;
+    }
 };
-int main(){CircularQueue cq;int ch,x;do{cout&lt;&lt;&quot;\\n1.Enqueue 2.Dequeue 3.Peek 4.Display 0.Exit: &quot;;cin&gt;&gt;ch;switch(ch){case 1:cout&lt;&lt;&quot;Value: &quot;;cin&gt;&gt;x;cq.enqueue(x);break;case 2:cq.dequeue();break;case 3:cq.peek();break;case 4:cq.display();break;}}while(ch!=0);}</code></pre>
+
+int main() {
+    CircularQueue q;
+    int choice, value;
+
+    do {
+        cout &lt;&lt; &quot;\n--- Circular Queue Menu ---\n&quot;;
+        cout &lt;&lt; &quot;1. Enqueue (Insert)\n&quot;;
+        cout &lt;&lt; &quot;2. Dequeue (Delete)\n&quot;;
+        cout &lt;&lt; &quot;3. Display\n&quot;;
+        cout &lt;&lt; &quot;4. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter your choice: &quot;;
+        cin &gt;&gt; choice;
+
+        switch (choice) {
+            case 1:
+                cout &lt;&lt; &quot;Enter value to insert: &quot;;
+                cin &gt;&gt; value;
+                q.enqueue(value);
+                break;
+            case 2:
+                q.dequeue();
+                break;
+            case 3:
+                q.display();
+                break;
+            case 4:
+                cout &lt;&lt; &quot;Exiting...\n&quot;;
+                break;
+            default:
+                cout &lt;&lt; &quot;Invalid choice! Try again.\n&quot;;
+        }
+    } while (choice != 4);
+
+    return 0;
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – Circular Queue</h3><ol><li>Start with front = -1 and rear = -1.</li><li>Display the queue menu and read the user&#x27;s choice.</li><li>For Enqueue, check whether the queue is full. If not, move rear circularly using (rear + 1) % SIZE and insert the value.</li><li>For Dequeue, check whether the queue is empty. If not, remove the front value and move front circularly; reset both pointers when the last element is removed.</li><li>For Display, traverse from front to rear using circular indexing.</li><li>Repeat until Exit is selected. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-04">
-<div class="program-head">
-<div><span class="number">PRACTICAL 04</span><h2>Binary Search Tree Operations</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-04',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 04</span><h2>Binary Search Tree</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-04',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-04">#include &lt;iostream&gt;
+#include &lt;vector&gt;
 #include &lt;queue&gt;
+#include &lt;algorithm&gt;
+
 using namespace std;
-struct Node{int data;Node *left,*right;Node(int v):data(v),left(nullptr),right(nullptr){}};
-Node* insert(Node* r,int x){if(!r)return new Node(x);if(x&lt;r-&gt;data)r-&gt;left=insert(r-&gt;left,x);else if(x&gt;r-&gt;data)r-&gt;right=insert(r-&gt;right,x);return r;}
-bool search(Node* r,int x){if(!r)return false;if(r-&gt;data==x)return true;return x&lt;r-&gt;data?search(r-&gt;left,x):search(r-&gt;right,x);}
-Node* minNode(Node* r){while(r&amp;&amp;r-&gt;left)r=r-&gt;left;return r;}
-Node* removeNode(Node* r,int x){if(!r)return nullptr;if(x&lt;r-&gt;data)r-&gt;left=removeNode(r-&gt;left,x);else if(x&gt;r-&gt;data)r-&gt;right=removeNode(r-&gt;right,x);else{if(!r-&gt;left){Node*t=r-&gt;right;delete r;return t;}if(!r-&gt;right){Node*t=r-&gt;left;delete r;return t;}Node*t=minNode(r-&gt;right);r-&gt;data=t-&gt;data;r-&gt;right=removeNode(r-&gt;right,t-&gt;data);}return r;}
-void inorder(Node*r){if(r){inorder(r-&gt;left);cout&lt;&lt;r-&gt;data&lt;&lt;&#x27; &#x27;;inorder(r-&gt;right);}}
-void preorder(Node*r){if(r){cout&lt;&lt;r-&gt;data&lt;&lt;&#x27; &#x27;;preorder(r-&gt;left);preorder(r-&gt;right);}}
-void postorder(Node*r){if(r){postorder(r-&gt;left);postorder(r-&gt;right);cout&lt;&lt;r-&gt;data&lt;&lt;&#x27; &#x27;;}}
-int height(Node*r){return r?1+max(height(r-&gt;left),height(r-&gt;right)):0;}
-void mirror(Node*r){if(r){swap(r-&gt;left,r-&gt;right);mirror(r-&gt;left);mirror(r-&gt;right);}}
-void levelOrder(Node*r){if(!r)return;queue&lt;Node*&gt;q;q.push(r);while(!q.empty()){Node*t=q.front();q.pop();cout&lt;&lt;t-&gt;data&lt;&lt;&#x27; &#x27;;if(t-&gt;left)q.push(t-&gt;left);if(t-&gt;right)q.push(t-&gt;right);}}
-int main(){Node*root=nullptr;int ch,x;do{cout&lt;&lt;&quot;\\n1.Insert 2.Search 3.Delete 4.Inorder 5.Preorder 6.Postorder 7.Height 8.Mirror 9.Level order 0.Exit: &quot;;cin&gt;&gt;ch;switch(ch){case 1:cout&lt;&lt;&quot;Value: &quot;;cin&gt;&gt;x;root=insert(root,x);break;case 2:cout&lt;&lt;&quot;Search value: &quot;;cin&gt;&gt;x;cout&lt;&lt;(search(root,x)?&quot;Found\\n&quot;:&quot;Not found\\n&quot;);break;case 3:cout&lt;&lt;&quot;Delete value: &quot;;cin&gt;&gt;x;root=removeNode(root,x);break;case 4:inorder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;case 5:preorder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;case 6:postorder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;case 7:cout&lt;&lt;&quot;Height: &quot;&lt;&lt;height(root)&lt;&lt;&#x27;\\n&#x27;;break;case 8:mirror(root);cout&lt;&lt;&quot;Tree mirrored\\n&quot;;break;case 9:levelOrder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;}}while(ch!=0);}</code></pre>
+
+struct Node {
+    int key;
+    Node* left;
+    Node* right;
+
+    Node(int val) : key(val), left(nullptr), right(nullptr) {}
+};
+
+class BST {
+public:
+    Node* root;
+
+    BST() : root(nullptr) {}
+
+    ~BST() {
+        destroy(root);
+    }
+
+    void destroy(Node* node) {
+        if (!node) return;
+        destroy(node-&gt;left);
+        destroy(node-&gt;right);
+        delete node;
+    }
+
+    Node* insertNode(Node* node, int key) {
+        if (!node) return new Node(key);
+        if (key &lt; node-&gt;key) {
+            node-&gt;left = insertNode(node-&gt;left, key);
+        } else if (key &gt; node-&gt;key) {
+            node-&gt;right = insertNode(node-&gt;right, key);
+        } else {
+            cout &lt;&lt; &quot;Duplicate entry &#x27;&quot; &lt;&lt; key &lt;&lt; &quot;&#x27; not inserted.\n&quot;;
+        }
+        return node;
+    }
+
+    void insert(int key) {
+        root = insertNode(root, key);
+    }
+
+    Node* minValueNode(Node* node) {
+        Node* current = node;
+        while (current &amp;&amp; current-&gt;left) current = current-&gt;left;
+        return current;
+    }
+
+    Node* deleteNode(Node* node, int key) {
+        if (!node) return nullptr;
+        if (key &lt; node-&gt;key) {
+            node-&gt;left = deleteNode(node-&gt;left, key);
+        } else if (key &gt; node-&gt;key) {
+            node-&gt;right = deleteNode(node-&gt;right, key);
+        } else {
+            if (!node-&gt;left) {
+                Node* temp = node-&gt;right;
+                delete node;
+                return temp;
+            } else if (!node-&gt;right) {
+                Node* temp = node-&gt;left;
+                delete node;
+                return temp;
+            }
+            Node* temp = minValueNode(node-&gt;right);
+            node-&gt;key = temp-&gt;key;
+            node-&gt;right = deleteNode(node-&gt;right, temp-&gt;key);
+        }
+        return node;
+    }
+
+    void remove(int key) {
+        root = deleteNode(root, key);
+    }
+
+    Node* searchNode(Node* node, int key) {
+        if (!node || node-&gt;key == key) return node;
+        if (key &lt; node-&gt;key) return searchNode(node-&gt;left, key);
+        return searchNode(node-&gt;right, key);
+    }
+
+    bool search(int key) {
+        return searchNode(root, key) != nullptr;
+    }
+
+    void inorder(Node* node) {
+        if (!node) return;
+        inorder(node-&gt;left);
+        cout &lt;&lt; node-&gt;key &lt;&lt; &quot; &quot;;
+        inorder(node-&gt;right);
+    }
+
+    void preorder(Node* node) {
+        if (!node) return;
+        cout &lt;&lt; node-&gt;key &lt;&lt; &quot; &quot;;
+        preorder(node-&gt;left);
+        preorder(node-&gt;right);
+    }
+
+    void postorder(Node* node) {
+        if (!node) return;
+        postorder(node-&gt;left);
+        postorder(node-&gt;right);
+        cout &lt;&lt; node-&gt;key &lt;&lt; &quot; &quot;;
+    }
+
+    int depth(Node* node) {
+        if (!node) return 0;
+        return 1 + max(depth(node-&gt;left), depth(node-&gt;right));
+    }
+
+    Node* mirrorTree(Node* node) {
+        if (!node) return nullptr;
+        Node* leftMirror = mirrorTree(node-&gt;left);
+        Node* rightMirror = mirrorTree(node-&gt;right);
+        node-&gt;left = rightMirror;
+        node-&gt;right = leftMirror;
+        return node;
+    }
+
+    void mirror() {
+        root = mirrorTree(root);
+        cout &lt;&lt; &quot;Tree mirrored successfully.\n&quot;;
+    }
+
+    Node* clone(Node* node) {
+        if (!node) return nullptr;
+        Node* newNode = new Node(node-&gt;key);
+        newNode-&gt;left = clone(node-&gt;left);
+        newNode-&gt;right = clone(node-&gt;right);
+        return newNode;
+    }
+
+    BST* copyTree() {
+        BST* newTree = new BST();
+        newTree-&gt;root = clone(root);
+        return newTree;
+    }
+
+    void displayParents(Node* node) {
+        if (!node) return;
+        if (node-&gt;left || node-&gt;right) {
+            cout &lt;&lt; node-&gt;key &lt;&lt; &quot; -&gt; [ &quot;;
+            if (node-&gt;left) cout &lt;&lt; node-&gt;left-&gt;key &lt;&lt; &quot; &quot;;
+            if (node-&gt;right) cout &lt;&lt; node-&gt;right-&gt;key &lt;&lt; &quot; &quot;;
+            cout &lt;&lt; &quot;]\n&quot;;
+        }
+        displayParents(node-&gt;left);
+        displayParents(node-&gt;right);
+    }
+
+    void displayLeaves(Node* node) {
+        if (!node) return;
+        if (!node-&gt;left &amp;&amp; !node-&gt;right) {
+            cout &lt;&lt; node-&gt;key &lt;&lt; &quot; &quot;;
+        }
+        displayLeaves(node-&gt;left);
+        displayLeaves(node-&gt;right);
+    }
+
+    void levelOrder() {
+        if (!root) return;
+        queue&lt;Node*&gt; q;
+        q.push(root);
+        int level = 0;
+
+        while (!q.empty()) {
+            int size = q.size();
+            cout &lt;&lt; &quot;Level &quot; &lt;&lt; level++ &lt;&lt; &quot;: &quot;;
+            for (int i = 0; i &lt; size; ++i) {
+                Node* curr = q.front();
+                q.pop();
+                cout &lt;&lt; curr-&gt;key &lt;&lt; &quot; &quot;;
+                if (curr-&gt;left) q.push(curr-&gt;left);
+                if (curr-&gt;right) q.push(curr-&gt;right);
+            }
+            cout &lt;&lt; &quot;\n&quot;;
+        }
+    }
+};
+
+int main() {
+    BST bst;
+    BST* copiedBst = nullptr;
+    int choice, val;
+
+    while (true) {
+        cout &lt;&lt; &quot;\n--- Binary Search Tree Operations Menu ---\n&quot;;
+        cout &lt;&lt; &quot;1. Insert Node\n&quot;;
+        cout &lt;&lt; &quot;2. Delete Node\n&quot;;
+        cout &lt;&lt; &quot;3. Search for Node\n&quot;;
+        cout &lt;&lt; &quot;4. Display Traversals\n&quot;;
+        cout &lt;&lt; &quot;5. Display Tree Depth\n&quot;;
+        cout &lt;&lt; &quot;6. Mirror Image of Tree\n&quot;;
+        cout &lt;&lt; &quot;7. Copy Tree\n&quot;;
+        cout &lt;&lt; &quot;8. Display Parent Nodes with Children\n&quot;;
+        cout &lt;&lt; &quot;9. Display Leaf Nodes\n&quot;;
+        cout &lt;&lt; &quot;10. Display Tree Level-wise\n&quot;;
+        cout &lt;&lt; &quot;11. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter your choice (1-11): &quot;;
+        cin &gt;&gt; choice;
+
+        switch (choice) {
+            case 1:
+                cout &lt;&lt; &quot;Enter value to insert: &quot;;
+                cin &gt;&gt; val;
+                bst.insert(val);
+                break;
+            case 2:
+                cout &lt;&lt; &quot;Enter value to delete: &quot;;
+                cin &gt;&gt; val;
+                bst.remove(val);
+                break;
+            case 3:
+                cout &lt;&lt; &quot;Enter value to search: &quot;;
+                cin &gt;&gt; val;
+                if (bst.search(val)) cout &lt;&lt; &quot;Value &quot; &lt;&lt; val &lt;&lt; &quot; found in the tree.\n&quot;;
+                else cout &lt;&lt; &quot;Value &quot; &lt;&lt; val &lt;&lt; &quot; not found.\n&quot;;
+                break;
+            case 4:
+                cout &lt;&lt; &quot;Inorder: &quot;; bst.inorder(bst.root); cout &lt;&lt; &quot;\n&quot;;
+                cout &lt;&lt; &quot;Preorder: &quot;; bst.preorder(bst.root); cout &lt;&lt; &quot;\n&quot;;
+                cout &lt;&lt; &quot;Postorder: &quot;; bst.postorder(bst.root); cout &lt;&lt; &quot;\n&quot;;
+                break;
+            case 5:
+                cout &lt;&lt; &quot;Depth of Tree: &quot; &lt;&lt; bst.depth(bst.root) &lt;&lt; &quot;\n&quot;;
+                break;
+            case 6:
+                bst.mirror();
+                break;
+            case 7:
+                delete copiedBst;
+                copiedBst = bst.copyTree();
+                cout &lt;&lt; &quot;Tree copied successfully.\nCopied Tree (Inorder): &quot;;
+                copiedBst-&gt;inorder(copiedBst-&gt;root);
+                cout &lt;&lt; &quot;\n&quot;;
+                break;
+            case 8:
+                cout &lt;&lt; &quot;Parent -&gt; Children\n&quot;;
+                bst.displayParents(bst.root);
+                break;
+            case 9:
+                cout &lt;&lt; &quot;Leaf Nodes: &quot;;
+                bst.displayLeaves(bst.root);
+                cout &lt;&lt; &quot;\n&quot;;
+                break;
+            case 10:
+                bst.levelOrder();
+                break;
+            case 11:
+                delete copiedBst;
+                cout &lt;&lt; &quot;Exiting program.\n&quot;;
+                return 0;
+            default:
+                cout &lt;&lt; &quot;Invalid choice. Please try again.\n&quot;;
+        }
+    }
+}\n/*
+import copy
+from collections import deque
+
+
+class Node:
+    def __init__(self, key):
+        self.key = key
+        self.left = None
+        self.right = None
+
+
+class BST:
+    def __init__(self):
+        self.root = None
+
+    def insert(self, key):
+        def _insert(root, key):
+            if root is None:
+                return Node(key)
+            if key &lt; root.key:
+                root.left = _insert(root.left, key)
+            elif key &gt; root.key:
+                root.right = _insert(root.right, key)
+            else:
+                print(f&quot;Duplicate entry &#x27;{key}&#x27; not inserted.&quot;)
+            return root
+
+        self.root = _insert(self.root, key)
+
+    def delete(self, key):
+        def _min_value_node(node):
+            current = node
+            while current.left:
+                current = current.left
+            return current
+
+        def _delete(root, key):
+            if not root:
+                return root
+            if key &lt; root.key:
+                root.left = _delete(root.left, key)
+            elif key &gt; root.key:
+                root.right = _delete(root.right, key)
+            else:
+                if not root.left:
+                    return root.right
+                elif not root.right:
+                    return root.left
+                temp = _min_value_node(root.right)
+                root.key = temp.key
+                root.right = _delete(root.right, temp.key)
+            return root
+
+        self.root = _delete(self.root, key)
+
+    def search(self, key):
+        def _search(root, key):
+            if not root or root.key == key:
+                return root
+            if key &lt; root.key:
+                return _search(root.left, key)
+            else:
+                return _search(root.right, key)
+
+        return _search(self.root, key)
+
+    def inorder(self):
+        result = []
+
+        def _inorder(root):
+            if root:
+                _inorder(root.left)
+                result.append(root.key)
+                _inorder(root.right)
+
+        _inorder(self.root)
+        return result
+
+    def preorder(self):
+        result = []
+
+        def _preorder(root):
+            if root:
+                result.append(root.key)
+                _preorder(root.left)
+                _preorder(root.right)
+
+        _preorder(self.root)
+        return result
+
+    def postorder(self):
+        result = []
+
+        def _postorder(root):
+            if root:
+                _postorder(root.left)
+                _postorder(root.right)
+                result.append(root.key)
+
+        _postorder(self.root)
+        return result
+
+    def depth(self):
+        def _depth(node):
+            if not node:
+                return 0
+            return 1 + max(_depth(node.left), _depth(node.right))
+
+        return _depth(self.root)
+
+    def mirror(self):
+        def _mirror(node):
+            if node:
+                node.left, node.right = _mirror(node.right), _mirror(node.left)
+            return node
+
+        self.root = _mirror(self.root)
+        print(&quot;Tree mirrored successfully.&quot;)
+
+    def copy(self):
+        return copy.deepcopy(self)
+
+    def display_parents(self):
+        result = []
+
+        def _display(root):
+            if root:
+                children = []
+                if root.left:
+                    children.append(root.left.key)
+                if root.right:
+                    children.append(root.right.key)
+                if children:
+                    result.append((root.key, children))
+                _display(root.left)
+                _display(root.right)
+
+        _display(self.root)
+        return result
+
+    def display_leaves(self):
+        leaves = []
+
+        def _leaves(node):
+            if node:
+                if not node.left and not node.right:
+                    leaves.append(node.key)
+                _leaves(node.left)
+                _leaves(node.right)
+
+        _leaves(self.root)
+        return leaves
+
+    def level_order(self):
+        if not self.root:
+            return []
+        result = []
+        queue = deque([self.root])
+        while queue:
+            level_size = len(queue)
+            level_nodes = []
+            for _ in range(level_size):
+                node = queue.popleft()
+                level_nodes.append(node.key)
+                if node.left:
+                    queue.append(node.left)
+                if node.right:
+                    queue.append(node.right)
+            result.append(level_nodes)
+        return result
+
+
+def main():
+    bst = BST()
+    copied_bst = None
+
+    while True:
+        print(&quot;\n--- Binary Search Tree Operations Menu ---&quot;)
+        print(&quot;1. Insert Node&quot;)
+        print(&quot;2. Delete Node&quot;)
+        print(&quot;3. Search for Node&quot;)
+        print(&quot;4. Display Traversals&quot;)
+        print(&quot;5. Display Tree Depth&quot;)
+        print(&quot;6. Mirror Image of Tree&quot;)
+        print(&quot;7. Copy Tree&quot;)
+        print(&quot;8. Display Parent Nodes with Children&quot;)
+        print(&quot;9. Display Leaf Nodes&quot;)
+        print(&quot;10. Display Tree Level-wise&quot;)
+        print(&quot;11. Exit&quot;)
+
+        choice = input(&quot;Enter your choice (1-11): &quot;)
+
+        if choice == &#x27;1&#x27;:
+            value = int(input(&quot;Enter value to insert: &quot;))
+            bst.insert(value)
+        elif choice == &#x27;2&#x27;:
+            value = int(input(&quot;Enter value to delete: &quot;))
+            bst.delete(value)
+        elif choice == &#x27;3&#x27;:
+            value = int(input(&quot;Enter value to search: &quot;))
+            node = bst.search(value)
+            if node:
+                print(f&quot;Value {value} found in the tree.&quot;)
+            else:
+                print(f&quot;Value {value} not found.&quot;)
+        elif choice == &#x27;4&#x27;:
+            print(&quot;Inorder:&quot;, bst.inorder())
+            print(&quot;Preorder:&quot;, bst.preorder())
+            print(&quot;Postorder:&quot;, bst.postorder())
+        elif choice == &#x27;5&#x27;:
+            print(&quot;Depth of Tree:&quot;, bst.depth())
+        elif choice == &#x27;6&#x27;:
+            bst.mirror()
+        elif choice == &#x27;7&#x27;:
+            copied_bst = bst.copy()
+            print(&quot;Tree copied successfully.&quot;)
+            if copied_bst:
+                print(&quot;Copied Tree (Inorder):&quot;, copied_bst.inorder())
+        elif choice == &#x27;8&#x27;:
+            pairs = bst.display_parents()
+            if not pairs:
+                print(&quot;No parent-child pairs (tree may be empty or single node).&quot;)
+            else:
+                print(&quot;Parent -&gt; Children&quot;)
+                for parent, children in pairs:
+                    print(f&quot;{parent} -&gt; {children}&quot;)
+        elif choice == &#x27;9&#x27;:
+            leaves = bst.display_leaves()
+            print(&quot;Leaf Nodes:&quot;, leaves)
+        elif choice == &#x27;10&#x27;:
+            levels = bst.level_order()
+            for i, level in enumerate(levels):
+                print(f&quot;Level {i}: {level}&quot;)
+        elif choice == &#x27;11&#x27;:
+            print(&quot;Exiting program.&quot;)
+            break
+        else:
+            print(&quot;Invalid choice. Please try again.&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main() 
+*/</code></pre>
+<div class="algorithm"><h3>Algorithm – Binary Search Tree</h3><ol><li>Start with an empty BST.</li><li>Insert each value by comparing it with the current node: smaller values go left and larger values go right.</li><li>Delete a node using the three cases: no child, one child, or two children (replace with inorder successor).</li><li>Search by comparing the key and moving left or right.</li><li>Perform inorder, preorder and postorder traversals recursively.</li><li>Calculate depth, mirror the tree, clone the tree, display parent-child pairs and leaf nodes.</li><li>Use a queue for level-order traversal and display nodes level by level.</li><li>Repeat menu operations until Exit. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-05">
-<div class="program-head">
-<div><span class="number">PRACTICAL 05</span><h2>Minimum Spanning Tree – Prim&#x27;s and Kruskal&#x27;s</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-05',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 05</span><h2>Minimum Spanning Tree</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-05',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-05">#include &lt;iostream&gt;
 #include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;unordered_map&gt;
 #include &lt;algorithm&gt;
-#include &lt;climits&gt;
+#include &lt;queue&gt;
+
 using namespace std;
-struct Edge{int u,v,w;};
-int findSet(vector&lt;int&gt;&amp;p,int x){return p[x]==x?x:p[x]=findSet(p,p[x]);}
-void kruskal(int n,vector&lt;Edge&gt; e){sort(e.begin(),e.end(),[](Edge a,Edge b){return a.w&lt;b.w;});vector&lt;int&gt;p(n);for(int i=0;i&lt;n;i++)p[i]=i;int total=0,used=0;cout&lt;&lt;&quot;Kruskal edges:\\n&quot;;for(auto x:e){int a=findSet(p,x.u),b=findSet(p,x.v);if(a!=b){p[a]=b;cout&lt;&lt;x.u&lt;&lt;&quot; - &quot;&lt;&lt;x.v&lt;&lt;&quot; : &quot;&lt;&lt;x.w&lt;&lt;&#x27;\\n&#x27;;total+=x.w;if(++used==n-1)break;}}if(used!=n-1)cout&lt;&lt;&quot;Graph is disconnected\\n&quot;;else cout&lt;&lt;&quot;Total cost: &quot;&lt;&lt;total&lt;&lt;&#x27;\\n&#x27;;}
-void prim(vector&lt;vector&lt;int&gt;&gt;&amp;g,int n){vector&lt;int&gt;key(n,INT_MAX),parent(n,-1);vector&lt;bool&gt;used(n,false);key[0]=0;int total=0;for(int k=0;k&lt;n;k++){int u=-1;for(int i=0;i&lt;n;i++)if(!used[i]&amp;&amp;(u==-1||key[i]&lt;key[u]))u=i;if(u==-1||key[u]==INT_MAX){cout&lt;&lt;&quot;Graph is disconnected\\n&quot;;return;}used[u]=true;total+=key[u];for(int v=0;v&lt;n;v++)if(g[u][v]&amp;&amp;!used[v]&amp;&amp;g[u][v]&lt;key[v])key[v]=g[u][v],parent[v]=u;}cout&lt;&lt;&quot;Prim edges:\\n&quot;;for(int i=1;i&lt;n;i++)cout&lt;&lt;parent[i]&lt;&lt;&quot; - &quot;&lt;&lt;i&lt;&lt;&quot; : &quot;&lt;&lt;g[i][parent[i]]&lt;&lt;&#x27;\\n&#x27;;cout&lt;&lt;&quot;Total cost: &quot;&lt;&lt;total&lt;&lt;&#x27;\\n&#x27;;}
-int main(){int n,m;cout&lt;&lt;&quot;Number of vertices and edges: &quot;;cin&gt;&gt;n&gt;&gt;m;vector&lt;Edge&gt;e;vector&lt;vector&lt;int&gt;&gt;g(n,vector&lt;int&gt;(n));cout&lt;&lt;&quot;Enter edges (u v weight), vertices numbered 0 to n-1:\\n&quot;;for(int i=0;i&lt;m;i++){int u,v,w;cin&gt;&gt;u&gt;&gt;v&gt;&gt;w;e.push_back({u,v,w});g[u][v]=g[v][u]=w;}kruskal(n,e);prim(g,n);}</code></pre>
+
+struct Edge {
+    int u, v, weight;
+};
+
+class CampusGraph {
+private:
+    int V;
+    unordered_map&lt;int, string&gt; indexToName;
+    unordered_map&lt;string, int&gt; nameToIndex;
+    vector&lt;Edge&gt; edges;
+    unordered_map&lt;int, vector&lt;pair&lt;int, int&gt;&gt;&gt; adjList;
+
+    int findParent(vector&lt;int&gt;&amp; parent, int i) {
+        if (parent[i] != i) {
+            parent[i] = findParent(parent, parent[i]);
+        }
+        return parent[i];
+    }
+
+    void unionSets(vector&lt;int&gt;&amp; parent, vector&lt;int&gt;&amp; rank, int xroot, int yroot) {
+        if (rank[xroot] &lt; rank[yroot]) {
+            parent[xroot] = yroot;
+        } else if (rank[xroot] &gt; rank[yroot]) {
+            parent[yroot] = xroot;
+        } else {
+            parent[yroot] = xroot;
+            rank[xroot]++;
+        }
+    }
+
+public:
+    CampusGraph() : V(0) {}
+
+    void addBuilding(const string&amp; name) {
+        if (nameToIndex.find(name) != nameToIndex.end()) {
+            cout &lt;&lt; &quot;Building &#x27;&quot; &lt;&lt; name &lt;&lt; &quot;&#x27; already exists.\n&quot;;
+            return;
+        }
+        indexToName[V] = name;
+        nameToIndex[name] = V;
+        adjList[V] = vector&lt;pair&lt;int, int&gt;&gt;();
+        V++;
+        cout &lt;&lt; &quot;Building &#x27;&quot; &lt;&lt; name &lt;&lt; &quot;&#x27; added successfully.\n&quot;;
+    }
+
+    void addDistance(const string&amp; b1, const string&amp; b2, int distance) {
+        if (nameToIndex.find(b1) == nameToIndex.end() || nameToIndex.find(b2) == nameToIndex.end()) {
+            cout &lt;&lt; &quot;One or both buildings not found.\n&quot;;
+            return;
+        }
+        int u = nameToIndex[b1];
+        int v = nameToIndex[b2];
+
+        edges.push_back({u, v, distance});
+        adjList[u].push_back({v, distance});
+        adjList[v].push_back({u, distance});
+
+        cout &lt;&lt; &quot;Distance of &quot; &lt;&lt; distance &lt;&lt; &quot; meters added between &#x27;&quot; &lt;&lt; b1 &lt;&lt; &quot;&#x27; and &#x27;&quot; &lt;&lt; b2 &lt;&lt; &quot;&#x27;.\n&quot;;
+    }
+
+    void displayGraph() {
+        if (V == 0) {
+            cout &lt;&lt; &quot;Graph is empty.\n&quot;;
+            return;
+        }
+        cout &lt;&lt; &quot;\n--- Campus Map ---\n&quot;;
+        for (int u = 0; u &lt; V; ++u) {
+            cout &lt;&lt; indexToName[u] &lt;&lt; &quot; is connected to:\n&quot;;
+            for (const auto&amp; edge : adjList[u]) {
+                int v = edge.first;
+                int w = edge.second;
+                cout &lt;&lt; &quot;  -&gt; &quot; &lt;&lt; indexToName[v] &lt;&lt; &quot; (&quot; &lt;&lt; w &lt;&lt; &quot; meters)\n&quot;;
+            }
+        }
+        cout &lt;&lt; &quot;\n&quot;;
+    }
+
+    void kruskalMST() {
+        if (V == 0) {
+            cout &lt;&lt; &quot;Graph is empty.\n&quot;;
+            return;
+        }
+
+        vector&lt;Edge&gt; sortedEdges = edges;
+        sort(sortedEdges.begin(), sortedEdges.end(), [](const Edge&amp; a, const Edge&amp; b) {
+            return a.weight &lt; b.weight;
+        });
+
+        vector&lt;int&gt; parent(V);
+        for (int i = 0; i &lt; V; ++i) parent[i] = i;
+        vector&lt;int&gt; rank(V, 0);
+
+        vector&lt;Edge&gt; result;
+        int totalWeight = 0;
+        int e = 0, i = 0;
+
+        while (e &lt; V - 1 &amp;&amp; i &lt; (int)sortedEdges.size()) {
+            Edge nextEdge = sortedEdges[i++];
+            int x = findParent(parent, nextEdge.u);
+            int y = findParent(parent, nextEdge.v);
+
+            if (x != y) {
+                result.push_back(nextEdge);
+                unionSets(parent, rank, x, y);
+                e++;
+                totalWeight += nextEdge.weight;
+            }
+        }
+
+        cout &lt;&lt; &quot;\nMinimum Spanning Tree (Kruskal&#x27;s Algorithm):\n&quot;;
+        for (const auto&amp; edge : result) {
+            cout &lt;&lt; indexToName[edge.u] &lt;&lt; &quot; - &quot; &lt;&lt; indexToName[edge.v] &lt;&lt; &quot;: &quot; &lt;&lt; edge.weight &lt;&lt; &quot; meters\n&quot;;
+        }
+        cout &lt;&lt; &quot;Total Distance: &quot; &lt;&lt; totalWeight &lt;&lt; &quot; meters\n&quot;;
+    }
+
+    void primMST() {
+        if (V == 0) {
+            cout &lt;&lt; &quot;Graph is empty.\n&quot;;
+            return;
+        }
+
+        typedef pair&lt;int, pair&lt;int, int&gt;&gt; HeapElement;
+        priority_queue&lt;HeapElement, vector&lt;HeapElement&gt;, greater&lt;HeapElement&gt;&gt; minHeap;
+
+        vector&lt;bool&gt; visited(V, false);
+        vector&lt;Edge&gt; result;
+        int totalWeight = 0;
+
+        minHeap.push({0, {0, -1}});
+
+        while (!minHeap.empty()) {
+            auto top = minHeap.top();
+            minHeap.pop();
+
+            int weight = top.first;
+            int u = top.second.first;
+            int parent = top.second.second;
+
+            if (visited[u]) continue;
+            visited[u] = true;
+
+            if (parent != -1) {
+                result.push_back({parent, u, weight});
+                totalWeight += weight;
+            }
+
+            for (const auto&amp; neighbor : adjList[u]) {
+                int v = neighbor.first;
+                int w = neighbor.second;
+                if (!visited[v]) {
+                    minHeap.push({w, {v, u}});
+                }
+            }
+        }
+
+        cout &lt;&lt; &quot;\nMinimum Spanning Tree (Prim&#x27;s Algorithm):\n&quot;;
+        for (const auto&amp; edge : result) {
+            cout &lt;&lt; indexToName[edge.u] &lt;&lt; &quot; - &quot; &lt;&lt; indexToName[edge.v] &lt;&lt; &quot;: &quot; &lt;&lt; edge.weight &lt;&lt; &quot; meters\n&quot;;
+        }
+        cout &lt;&lt; &quot;Total Distance: &quot; &lt;&lt; totalWeight &lt;&lt; &quot; meters\n&quot;;
+    }
+};
+
+int main() {
+    CampusGraph g;
+    int choice;
+
+    while (true) {
+        cout &lt;&lt; &quot;\n--- College Campus Graph Menu ---\n&quot;;
+        cout &lt;&lt; &quot;1. Add Building\n&quot;;
+        cout &lt;&lt; &quot;2. Add Distance Between Buildings\n&quot;;
+        cout &lt;&lt; &quot;3. Display Campus Map\n&quot;;
+        cout &lt;&lt; &quot;4. Minimum Spanning Tree (Kruskal&#x27;s Algorithm)\n&quot;;
+        cout &lt;&lt; &quot;5. Minimum Spanning Tree (Prim&#x27;s Algorithm)\n&quot;;
+        cout &lt;&lt; &quot;6. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter your choice (1-6): &quot;;
+        cin &gt;&gt; choice;
+
+        if (choice == 1) {
+            string name;
+            cout &lt;&lt; &quot;Enter building name: &quot;;
+            cin &gt;&gt; ws;
+            getline(cin, name);
+            g.addBuilding(name);
+        } else if (choice == 2) {
+            string b1, b2;
+            int distance;
+            cout &lt;&lt; &quot;Enter first building name: &quot;;
+            cin &gt;&gt; ws;
+            getline(cin, b1);
+            cout &lt;&lt; &quot;Enter second building name: &quot;;
+            getline(cin, b2);
+            cout &lt;&lt; &quot;Enter distance in meters: &quot;;
+            if (!(cin &gt;&gt; distance)) {
+                cout &lt;&lt; &quot;Invalid distance. Please enter an integer.\n&quot;;
+                cin.clear();
+                cin.ignore(10000, &#x27;\n&#x27;);
+                continue;
+            }
+            g.addDistance(b1, b2, distance);
+        } else if (choice == 3) {
+            g.displayGraph();
+        } else if (choice == 4) {
+            g.kruskalMST();
+        } else if (choice == 5) {
+            g.primMST();
+        } else if (choice == 6) {
+            cout &lt;&lt; &quot;Exiting program.\n&quot;;
+            break;
+        } else {
+            cout &lt;&lt; &quot;Invalid choice. Please try again.\n&quot;;
+        }
+    }
+
+    return 0;
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – Minimum Spanning Tree: Prim&#x27;s and Kruskal&#x27;s</h3><ol><li>Start and create an empty weighted, undirected campus graph.</li><li>Add building names as vertices and distances as weighted edges.</li><li>For Kruskal&#x27;s algorithm, sort all edges in increasing order of weight.</li><li>Initialize each vertex as a separate set. Select the next lightest edge if it connects two different sets, then union those sets.</li><li>Continue until V - 1 edges are selected or all edges are checked.</li><li>For Prim&#x27;s algorithm, start from vertex 0 and use a min-priority queue to select the smallest edge leading to an unvisited vertex.</li><li>Add each selected edge and update the total distance.</li><li>Display the MST edges and total distance. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-06">
-<div class="program-head">
-<div><span class="number">PRACTICAL 06</span><h2>Heap Sort</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-06',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 06</span><h2>Heap Sort</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-06',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-06">#include &lt;iostream&gt;
 #include &lt;vector&gt;
+
 using namespace std;
-void heapify(vector&lt;int&gt;&amp;a,int n,int i){int largest=i,l=2*i+1,r=2*i+2;if(l&lt;n&amp;&amp;a[l]&gt;a[largest])largest=l;if(r&lt;n&amp;&amp;a[r]&gt;a[largest])largest=r;if(largest!=i){swap(a[i],a[largest]);heapify(a,n,largest);}}
-void heapSort(vector&lt;int&gt;&amp;a){int n=a.size();for(int i=n/2-1;i&gt;=0;i--)heapify(a,n,i);for(int i=n-1;i&gt;0;i--){swap(a[0],a[i]);heapify(a,i,0);}}
-int main(){int n;cout&lt;&lt;&quot;Number of elements: &quot;;cin&gt;&gt;n;vector&lt;int&gt;a(n);cout&lt;&lt;&quot;Enter elements: &quot;;for(int&amp;x:a)cin&gt;&gt;x;heapSort(a);cout&lt;&lt;&quot;Sorted array: &quot;;for(int x:a)cout&lt;&lt;x&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+
+void heapify(vector&lt;int&gt;&amp; arr, int n, int i) {
+    int largest = i;
+    int l = 2 * i + 1;
+    int r = 2 * i + 2;
+
+    if (l &lt; n &amp;&amp; arr[l] &gt; arr[largest])
+        largest = l;
+
+    if (r &lt; n &amp;&amp; arr[r] &gt; arr[largest])
+        largest = r;
+
+    if (largest != i) {
+        swap(arr[i], arr[largest]);
+        heapify(arr, n, largest);
+    }
+}
+
+void heapSort(vector&lt;int&gt;&amp; arr) {
+    int n = arr.size();
+
+    for (int i = n / 2 - 1; i &gt;= 0; i--) {
+        heapify(arr, n, i);
+    }
+
+    for (int i = n - 1; i &gt; 0; i--) {
+        swap(arr[0], arr[i]);
+        heapify(arr, i, 0);
+    }
+}
+
+void printArray(const vector&lt;int&gt;&amp; arr) {
+    for (int num : arr) {
+        cout &lt;&lt; num &lt;&lt; &quot; &quot;;
+    }
+    cout &lt;&lt; endl;
+}
+
+int main() {
+    vector&lt;int&gt; arr = {9, 4, 3, 8, 10, 2, 5};
+
+    heapSort(arr);
+
+    cout &lt;&lt; &quot;Sorted array is \n&quot;;
+    printArray(arr);
+
+    return 0;
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – Heap Sort</h3><ol><li>Start with the input array.</li><li>Build a max heap by applying heapify from the last non-leaf node up to the root.</li><li>Swap the root (largest element) with the last element of the heap.</li><li>Reduce the heap size by one and apply heapify to restore the max-heap property.</li><li>Repeat until only one element remains in the heap.</li><li>Display the sorted array. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-07">
-<div class="program-head">
-<div><span class="number">PRACTICAL 07</span><h2>Divide and Conquer – Merge Sort</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-07',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 07</span><h2>Divide and Conquer (Merge Sort)</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-07',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-07">#include &lt;iostream&gt;
 #include &lt;vector&gt;
+#include &lt;string&gt;
+
 using namespace std;
-void merge(vector&lt;int&gt;&amp;a,int l,int mid,int r){vector&lt;int&gt;temp;int i=l,j=mid+1;while(i&lt;=mid&amp;&amp;j&lt;=r){if(a[i]&lt;=a[j])temp.push_back(a[i++]);else temp.push_back(a[j++]);}while(i&lt;=mid)temp.push_back(a[i++]);while(j&lt;=r)temp.push_back(a[j++]);for(int k=0;k&lt;(int)temp.size();k++)a[l+k]=temp[k];}
-void mergeSort(vector&lt;int&gt;&amp;a,int l,int r){if(l&gt;=r)return;int mid=l+(r-l)/2;mergeSort(a,l,mid);mergeSort(a,mid+1,r);merge(a,l,mid,r);}
-int main(){int n;cout&lt;&lt;&quot;Number of delivery orders: &quot;;cin&gt;&gt;n;vector&lt;int&gt;time(n);cout&lt;&lt;&quot;Enter delivery times: &quot;;for(int&amp;x:time)cin&gt;&gt;x;mergeSort(time,0,n-1);cout&lt;&lt;&quot;Orders sorted by delivery time: &quot;;for(int x:time)cout&lt;&lt;x&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+
+struct Order {
+    string id;
+    int delivery_time;
+};
+
+void merge(vector&lt;Order&gt;&amp; arr, int left, int mid, int right) {
+    int n1 = mid - left + 1;
+    int n2 = right - mid;
+
+    vector&lt;Order&gt; left_half(n1);
+    vector&lt;Order&gt; right_half(n2);
+
+    for (int i = 0; i &lt; n1; i++)
+        left_half[i] = arr[left + i];
+    for (int j = 0; j &lt; n2; j++)
+        right_half[j] = arr[mid + 1 + j];
+
+    int i = 0, j = 0, k = left;
+
+    while (i &lt; n1 &amp;&amp; j &lt; n2) {
+        if (left_half[i].delivery_time &lt;= right_half[j].delivery_time) {
+            arr[k] = left_half[i];
+            i++;
+        } else {
+            arr[k] = right_half[j];
+            j++;
+        }
+        k++;
+    }
+
+    while (i &lt; n1) {
+        arr[k] = left_half[i];
+        i++;
+        k++;
+    }
+
+    while (j &lt; n2) {
+        arr[k] = right_half[j];
+        j++;
+        k++;
+    }
+}
+
+void mergeSort(vector&lt;Order&gt;&amp; arr, int left, int right) {
+    if (left &lt; right) {
+        int mid = left + (right - left) / 2;
+        mergeSort(arr, left, mid);
+        mergeSort(arr, mid + 1, right);
+        merge(arr, left, mid, right);
+    }
+}
+
+void displayOrders(const vector&lt;Order&gt;&amp; orders) {
+    if (orders.empty()) {
+        cout &lt;&lt; &quot;No orders to display.\n&quot;;
+        return;
+    }
+    cout &lt;&lt; &quot;\n--- Online Orders ---\n&quot;;
+    for (size_t i = 0; i &lt; orders.size(); ++i) {
+        cout &lt;&lt; (i + 1) &lt;&lt; &quot;. Order ID: &quot; &lt;&lt; orders[i].id 
+             &lt;&lt; &quot;, Delivery Time: &quot; &lt;&lt; orders[i].delivery_time &lt;&lt; &quot; minutes\n&quot;;
+    }
+}
+
+int main() {
+    vector&lt;Order&gt; orders;
+    int choice;
+
+    while (true) {
+        cout &lt;&lt; &quot;\n--- Online Delivery System Menu ---\n&quot;;
+        cout &lt;&lt; &quot;1. Add Order\n&quot;;
+        cout &lt;&lt; &quot;2. Display Orders\n&quot;;
+        cout &lt;&lt; &quot;3. Sort Orders by Delivery Time (Merge Sort)\n&quot;;
+        cout &lt;&lt; &quot;4. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter your choice (1-4): &quot;;
+        if (!(cin &gt;&gt; choice)) {
+            cin.clear();
+            cin.ignore(10000, &#x27;\n&#x27;);
+            cout &lt;&lt; &quot;Invalid choice. Please try again.\n&quot;;
+            continue;
+        }
+
+        if (choice == 1) {
+            Order o;
+            cout &lt;&lt; &quot;Enter Order ID: &quot;;
+            cin &gt;&gt; ws;
+            getline(cin, o.id);
+            cout &lt;&lt; &quot;Enter Delivery Time (in minutes): &quot;;
+            if (!(cin &gt;&gt; o.delivery_time)) {
+                cout &lt;&lt; &quot;Invalid delivery time. Please enter an integer.\n&quot;;
+                cin.clear();
+                cin.ignore(10000, &#x27;\n&#x27;);
+                continue;
+            }
+            orders.push_back(o);
+            cout &lt;&lt; &quot;Order added successfully.\n&quot;;
+        } else if (choice == 2) {
+            displayOrders(orders);
+        } else if (choice == 3) {
+            if (orders.empty()) {
+                cout &lt;&lt; &quot;No orders to sort.\n&quot;;
+            } else {
+                mergeSort(orders, 0, orders.size() - 1);
+                cout &lt;&lt; &quot;Orders sorted by delivery time successfully.\n&quot;;
+            }
+        } else if (choice == 4) {
+            cout &lt;&lt; &quot;Exiting program.\n&quot;;
+            break;
+        } else {
+            cout &lt;&lt; &quot;Invalid choice. Please try again.\n&quot;;
+        }
+    }
+
+    return 0;
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – Divide and Conquer: Merge Sort</h3><ol><li>Start with the list of delivery orders.</li><li>If the current subarray contains more than one element, divide it into two halves.</li><li>Recursively apply Merge Sort to the left half.</li><li>Recursively apply Merge Sort to the right half.</li><li>Merge the two sorted halves by repeatedly selecting the order with the smaller delivery time.</li><li>Copy any remaining elements into the merged array.</li><li>Display orders sorted by delivery time. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-08">
-<div class="program-head">
-<div><span class="number">PRACTICAL 08</span><h2>Greedy Algorithm – Fractional Knapsack</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-08',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 08</span><h2>Greedy Algorithm (Fractional Knapsack)</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-08',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-08">#include &lt;iostream&gt;
 #include &lt;vector&gt;
+#include &lt;string&gt;
 #include &lt;algorithm&gt;
 #include &lt;iomanip&gt;
+
 using namespace std;
-struct Item{double value,weight;};
-int main(){int n;double capacity;cout&lt;&lt;&quot;Number of items: &quot;;cin&gt;&gt;n;vector&lt;Item&gt;a(n);for(int i=0;i&lt;n;i++){cout&lt;&lt;&quot;Value and weight of item &quot;&lt;&lt;i+1&lt;&lt;&quot;: &quot;;cin&gt;&gt;a[i].value&gt;&gt;a[i].weight;}cout&lt;&lt;&quot;Knapsack capacity: &quot;;cin&gt;&gt;capacity;
-sort(a.begin(),a.end(),[](Item x,Item y){return x.value/x.weight&gt;y.value/y.weight;});double total=0;cout&lt;&lt;fixed&lt;&lt;setprecision(2);for(auto item:a){if(capacity&lt;=0)break;double take=min(1.0,capacity/item.weight);total+=take*item.value;capacity-=take*item.weight;cout&lt;&lt;&quot;Take &quot;&lt;&lt;take*100&lt;&lt;&quot;% of item (value &quot;&lt;&lt;item.value&lt;&lt;&quot;, weight &quot;&lt;&lt;item.weight&lt;&lt;&quot;)\\n&quot;;}cout&lt;&lt;&quot;Maximum value = &quot;&lt;&lt;total&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+
+struct Parcel {
+    string id;
+    double weight;
+    double profit;
+};
+
+struct SelectedParcel {
+    string id;
+    double weight_taken;
+    double profit_taken;
+};
+
+bool compareParcels(const Parcel&amp; a, const Parcel&amp; b) {
+    double r1 = a.profit / a.weight;
+    double r2 = b.profit / b.weight;
+    return r1 &gt; r2;
+}
+
+pair&lt;double, vector&lt;SelectedParcel&gt;&gt; fractionalKnapsack(vector&lt;Parcel&gt; parcels, double capacity) {
+    if (parcels.empty() || capacity &lt;= 0) {
+        return {0.0, {}};
+    }
+
+    sort(parcels.begin(), parcels.end(), compareParcels);
+
+    double total_profit = 0.0;
+    vector&lt;SelectedParcel&gt; selected;
+
+    for (const auto&amp; parcel : parcels) {
+        if (capacity == 0) break;
+
+        if (parcel.weight &lt;= capacity) {
+            selected.push_back({parcel.id, parcel.weight, parcel.profit});
+            total_profit += parcel.profit;
+            capacity -= parcel.weight;
+        } else {
+            double fraction = capacity / parcel.weight;
+            double profit = parcel.profit * fraction;
+            selected.push_back({parcel.id, capacity, profit});
+            total_profit += profit;
+            capacity = 0;
+            break;
+        }
+    }
+
+    return {total_profit, selected};
+}
+
+void displayParcels(const vector&lt;Parcel&gt;&amp; parcels) {
+    if (parcels.empty()) {
+        cout &lt;&lt; &quot;No parcels available.\n&quot;;
+        return;
+    }
+    cout &lt;&lt; &quot;\n--- Parcel List ---\n&quot;;
+    for (const auto&amp; p : parcels) {
+        cout &lt;&lt; &quot;ID: &quot; &lt;&lt; p.id &lt;&lt; &quot;, Weight: &quot; &lt;&lt; p.weight &lt;&lt; &quot; kg, Profit: &quot; &lt;&lt; p.profit &lt;&lt; &quot;\n&quot;;
+    }
+}
+
+int main() {
+    vector&lt;Parcel&gt; parcels;
+    double capacity = -1.0;
+    int choice;
+
+    cout &lt;&lt; fixed &lt;&lt; setprecision(2);
+
+    while (true) {
+        cout &lt;&lt; &quot;\n--- Shipping Optimization Menu ---\n&quot;;
+        cout &lt;&lt; &quot;1. Add Parcel\n&quot;;
+        cout &lt;&lt; &quot;2. Set Truck Capacity\n&quot;;
+        cout &lt;&lt; &quot;3. View All Parcels\n&quot;;
+        cout &lt;&lt; &quot;4. Compute Maximum Profit (Fractional Knapsack)\n&quot;;
+        cout &lt;&lt; &quot;5. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter your choice (1-5): &quot;;
+        
+        if (!(cin &gt;&gt; choice)) {
+            cin.clear();
+            cin.ignore(10000, &#x27;\n&#x27;);
+            cout &lt;&lt; &quot;Invalid choice. Please try again.\n&quot;;
+            continue;
+        }
+
+        if (choice == 1) {
+            string pid;
+            double weight, profit;
+            cout &lt;&lt; &quot;Enter Parcel ID: &quot;;
+            cin &gt;&gt; ws;
+            getline(cin, pid);
+            cout &lt;&lt; &quot;Enter Weight (kg): &quot;;
+            if (!(cin &gt;&gt; weight)) {
+                cout &lt;&lt; &quot;Invalid input. Please enter numeric values for weight.\n&quot;;
+                cin.clear();
+                cin.ignore(10000, &#x27;\n&#x27;);
+                continue;
+            }
+            cout &lt;&lt; &quot;Enter Profit: &quot;;
+            if (!(cin &gt;&gt; profit)) {
+                cout &lt;&lt; &quot;Invalid input. Please enter numeric values for profit.\n&quot;;
+                cin.clear();
+                cin.ignore(10000, &#x27;\n&#x27;);
+                continue;
+            }
+
+            if (weight &lt;= 0 || profit &lt;= 0) {
+                cout &lt;&lt; &quot;Weight and profit must be positive.\n&quot;;
+                continue;
+            }
+
+            parcels.push_back({pid, weight, profit});
+            cout &lt;&lt; &quot;Parcel added.\n&quot;;
+        } else if (choice == 2) {
+            double cap;
+            cout &lt;&lt; &quot;Enter Truck Capacity (kg): &quot;;
+            if (!(cin &gt;&gt; cap)) {
+                cout &lt;&lt; &quot;Invalid input. Please enter a numeric value.\n&quot;;
+                cin.clear();
+                cin.ignore(10000, &#x27;\n&#x27;);
+                continue;
+            }
+            if (cap &lt;= 0) {
+                cout &lt;&lt; &quot;Capacity must be positive.\n&quot;;
+                continue;
+            }
+            capacity = cap;
+            cout &lt;&lt; &quot;Truck capacity set to &quot; &lt;&lt; capacity &lt;&lt; &quot; kg.\n&quot;;
+        } else if (choice == 3) {
+            displayParcels(parcels);
+        } else if (choice == 4) {
+            if (capacity &lt;= 0) {
+                cout &lt;&lt; &quot;Please set the truck capacity first.\n&quot;;
+            } else if (parcels.empty()) {
+                cout &lt;&lt; &quot;No parcels to consider.\n&quot;;
+            } else {
+                auto result = fractionalKnapsack(parcels, capacity);
+                cout &lt;&lt; &quot;\nMaximum Profit: &quot; &lt;&lt; result.first &lt;&lt; &quot;\n&quot;;
+                cout &lt;&lt; &quot;Parcels selected (including partials):\n&quot;;
+                for (const auto&amp; s : result.second) {
+                    cout &lt;&lt; &quot;  Parcel &quot; &lt;&lt; s.id &lt;&lt; &quot; | Taken: &quot; &lt;&lt; s.weight_taken 
+                         &lt;&lt; &quot; kg | Profit: &quot; &lt;&lt; s.profit_taken &lt;&lt; &quot;\n&quot;;
+                }
+            }
+        } else if (choice == 5) {
+            cout &lt;&lt; &quot;Exiting program.\n&quot;;
+            break;
+        } else {
+            cout &lt;&lt; &quot;Invalid choice. Please try again.\n&quot;;
+        }
+    }
+
+    return 0;
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – Greedy Algorithm: Fractional Knapsack</h3><ol><li>Start and read parcel IDs, weights, profits and truck capacity.</li><li>Calculate the profit-to-weight ratio for every parcel.</li><li>Sort parcels in descending order of profit-to-weight ratio.</li><li>Select complete parcels while they fit in the remaining capacity.</li><li>If the next parcel does not fit completely, take the fraction that fills the remaining capacity.</li><li>Add the selected profit to the total profit and update the remaining capacity.</li><li>Display selected parcels, weights taken and maximum profit. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-09">
-<div class="program-head">
-<div><span class="number">PRACTICAL 09</span><h2>String Processing – Naive Pattern Matching</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-09',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 09</span><h2>String Processing: Naive Pattern Matching</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-09',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-09">#include &lt;iostream&gt;
 #include &lt;string&gt;
+#include &lt;vector&gt;
+
 using namespace std;
-void naiveSearch(const string&amp; text,const string&amp; pattern){int n=text.size(),m=pattern.size(),matches=0;if(m==0){cout&lt;&lt;&quot;Empty pattern matches at index 0\\n&quot;;return;}for(int i=0;i&lt;=n-m;i++){int j=0;while(j&lt;m&amp;&amp;text[i+j]==pattern[j])j++;if(j==m){cout&lt;&lt;&quot;Pattern found at index &quot;&lt;&lt;i&lt;&lt;&#x27;\\n&#x27;;matches++;}}if(!matches)cout&lt;&lt;&quot;Pattern not found\\n&quot;;}
-int main(){string text,pattern;cout&lt;&lt;&quot;Enter text: &quot;;getline(cin,text);cout&lt;&lt;&quot;Enter pattern: &quot;;getline(cin,pattern);naiveSearch(text,pattern);}</code></pre>
+
+vector&lt;int&gt; naiveStringMatch(const string&amp; text, const string&amp; pattern) {
+    int n = text.length();
+    int m = pattern.length();
+    vector&lt;int&gt; positions;
+
+    if (m == 0) {
+        cout &lt;&lt; &quot;Empty pattern! Matches at all positions.\n&quot;;
+        for (int i = 0; i &lt;= n; ++i) {
+            positions.push_back(i);
+        }
+        return positions;
+    }
+
+    if (m &gt; n) {
+        return positions;
+    }
+
+    for (int i = 0; i &lt;= n - m; ++i) {
+        bool match = true;
+        for (int j = 0; j &lt; m; ++j) {
+            if (text[i + j] != pattern[j]) {
+                match = false;
+                break;
+            }
+        }
+        if (match) {
+            positions.push_back(i);
+        }
+    }
+
+    return positions;
+}
+
+int main() {
+    cout &lt;&lt; &quot;=== Naive String Matching Algorithm ===\n&quot;;
+
+    string text, pattern;
+    cout &lt;&lt; &quot;Enter the text: &quot;;
+    getline(cin, text);
+
+    cout &lt;&lt; &quot;Enter the pattern: &quot;;
+    getline(cin, pattern);
+
+    vector&lt;int&gt; result = naiveStringMatch(text, pattern);
+
+    if (!result.empty()) {
+        cout &lt;&lt; &quot;\nPattern found at indices: &quot;;
+        for (size_t i = 0; i &lt; result.size(); ++i) {
+            cout &lt;&lt; result[i] &lt;&lt; (i + 1 &lt; result.size() ? &quot;, &quot; : &quot;&quot;);
+        }
+        cout &lt;&lt; &quot;\n&quot;;
+
+        for (int idx : result) {
+            cout &lt;&lt; &quot;  text[&quot; &lt;&lt; idx &lt;&lt; &quot;:&quot; &lt;&lt; idx + pattern.length() &lt;&lt; &quot;] = &#x27;&quot;
+                 &lt;&lt; text.substr(idx, pattern.length()) &lt;&lt; &quot;&#x27;\n&quot;;
+        }
+    } else {
+        cout &lt;&lt; &quot;\nPattern not found in the text.\n&quot;;
+    }
+
+    return 0;
+}</code></pre>
+<div class="algorithm"><h3>Algorithm – String Processing: Naive Pattern Matching</h3><ol><li>Start and read the text and pattern.</li><li>Let n be the text length and m be the pattern length.</li><li>Align the pattern at each possible text position from 0 to n - m.</li><li>Compare the pattern characters with the corresponding text characters one by one.</li><li>If all characters match, store the starting index.</li><li>Continue checking all possible positions, including overlapping matches.</li><li>Display all matching indices and matched substrings, or report that the pattern was not found. Stop.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
 <section class="program" id="program-10">
-<div class="program-head">
-<div><span class="number">PRACTICAL 10</span><h2>AI Search – Maze Navigation Using BFS and A*</h2></div>
-<button class="copy-btn" type="button" onclick="copyCode('code-10',this)">Copy Code</button>
-</div>
-<div class="code-label">C++ source code</div>
+<div class="program-head"><div><span class="number">PRACTICAL 10</span><h2>AI Search Algorithm (BFS and A*)</h2></div><button class="copy-btn" type="button" onclick="copyCode('code-10',this)">Copy Code</button></div>
+<div class="code-label">C++ source code · Original code preserved</div>
 <pre><code id="code-10">#include &lt;iostream&gt;
 #include &lt;vector&gt;
+#include &lt;string&gt;
 #include &lt;queue&gt;
+#include &lt;map&gt;
 #include &lt;cmath&gt;
 #include &lt;algorithm&gt;
+
 using namespace std;
-struct Cell{int r,c;};
-const int N=5;int dr[]={-1,1,0,0},dc[]={0,0,-1,1};
-bool valid(int r,int c,vector&lt;vector&lt;int&gt;&gt;&amp;maze){return r&gt;=0&amp;&amp;r&lt;N&amp;&amp;c&gt;=0&amp;&amp;c&lt;N&amp;&amp;maze[r][c]==0;}
-void printPath(vector&lt;Cell&gt;path){if(path.empty()){cout&lt;&lt;&quot;No path found\\n&quot;;return;}for(auto p:path)cout&lt;&lt;&quot;(&quot;&lt;&lt;p.r&lt;&lt;&quot;,&quot;&lt;&lt;p.c&lt;&lt;&quot;) &quot;;cout&lt;&lt;&#x27;\\n&#x27;;}
-vector&lt;Cell&gt; bfs(vector&lt;vector&lt;int&gt;&gt;&amp;maze,Cell start,Cell goal){vector&lt;vector&lt;Cell&gt;&gt;par(N,vector&lt;Cell&gt;(N,{-1,-1}));vector&lt;vector&lt;bool&gt;&gt;vis(N,vector&lt;bool&gt;(N,false));queue&lt;Cell&gt;q;q.push(start);vis[start.r][start.c]=true;while(!q.empty()){Cell u=q.front();q.pop();if(u.r==goal.r&amp;&amp;u.c==goal.c)break;for(int k=0;k&lt;4;k++){int r=u.r+dr[k],c=u.c+dc[k];if(valid(r,c,maze)&amp;&amp;!vis[r][c])vis[r][c]=true,par[r][c]=u,q.push({r,c});}}vector&lt;Cell&gt;path;if(!vis[goal.r][goal.c])return path;for(Cell p=goal;!(p.r==start.r&amp;&amp;p.c==start.c);p=par[p.r][p.c])path.push_back(p);path.push_back(start);reverse(path.begin(),path.end());return path;}
-int heuristic(Cell a,Cell b){return abs(a.r-b.r)+abs(a.c-b.c);}
-vector&lt;Cell&gt; astar(vector&lt;vector&lt;int&gt;&gt;&amp;maze,Cell s,Cell goal){const int INF=1e9;vector&lt;vector&lt;int&gt;&gt;g(N,vector&lt;int&gt;(N,INF));vector&lt;vector&lt;Cell&gt;&gt;par(N,vector&lt;Cell&gt;(N,{-1,-1}));using State=pair&lt;int,Cell&gt;;struct Cmp{bool operator()(const State&amp;a,const State&amp;b)const{return a.first&gt;b.first;}};priority_queue&lt;State,vector&lt;State&gt;,Cmp&gt;pq;g[s.r][s.c]=0;pq.push({heuristic(s,goal),s});while(!pq.empty()){Cell u=pq.top().second;pq.pop();if(u.r==goal.r&amp;&amp;u.c==goal.c)break;for(int k=0;k&lt;4;k++){int r=u.r+dr[k],c=u.c+dc[k];if(valid(r,c,maze)&amp;&amp;g[u.r][u.c]+1&lt;g[r][c]){g[r][c]=g[u.r][u.c]+1;par[r][c]=u;pq.push({g[r][c]+heuristic({r,c},goal),{r,c}});}}}vector&lt;Cell&gt;path;if(g[goal.r][goal.c]==INF)return path;for(Cell p=goal;!(p.r==s.r&amp;&amp;p.c==s.c);p=par[p.r][p.c])path.push_back(p);path.push_back(s);reverse(path.begin(),path.end());return path;}
-int main(){vector&lt;vector&lt;int&gt;&gt;maze={{0,0,1,0,0},{1,0,1,0,1},{0,0,0,0,0},{0,1,1,1,0},{0,0,0,0,0}};Cell start={0,0},goal={4,4};cout&lt;&lt;&quot;Maze (0=open, 1=wall):\\n&quot;;for(auto row:maze){for(int x:row)cout&lt;&lt;x&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}cout&lt;&lt;&quot;BFS path: &quot;;printPath(bfs(maze,start,goal));cout&lt;&lt;&quot;A* path: &quot;;printPath(astar(maze,start,goal));}</code></pre>
+
+typedef pair&lt;int, int&gt; Point;
+
+const int dx[] = {0, 0, 1, -1};
+const int dy[] = {1, -1, 0, 0};
+
+void printMaze(vector&lt;string&gt; maze, const vector&lt;Point&gt;&amp; path) {
+    for (const auto&amp; p : path) {
+        if (maze[p.first][p.second] != &#x27;S&#x27; &amp;&amp; maze[p.first][p.second] != &#x27;G&#x27;) {
+            maze[p.first][p.second] = &#x27;*&#x27;;
+        }
+    }
+    for (const auto&amp; row : maze) {
+        for (char ch : row) {
+            cout &lt;&lt; ch &lt;&lt; &#x27; &#x27;;
+        }
+        cout &lt;&lt; &#x27;\n&#x27;;
+    }
+    cout &lt;&lt; &#x27;\n&#x27;;
+}
+
+int heuristic(Point a, Point b) {
+    return abs(a.first - b.first) + abs(a.second - b.second);
+}
+
+vector&lt;Point&gt; bfs(const vector&lt;string&gt;&amp; maze, Point start, Point goal) {
+    int n = maze.size();
+    int m = maze[0].size();
+
+    queue&lt;Point&gt; q;
+    vector&lt;vector&lt;bool&gt;&gt; visited(n, vector&lt;bool&gt;(m, false));
+    map&lt;Point, Point&gt; parent;
+
+    q.push(start);
+    visited[start.first][start.second] = true;
+
+    while (!q.empty()) {
+        Point curr = q.front();
+        q.pop();
+
+        if (curr == goal) {
+            vector&lt;Point&gt; path;
+            while (curr != start) {
+                path.push_back(curr);
+                curr = parent[curr];
+            }
+            path.push_back(start);
+            reverse(path.begin(), path.end());
+            return path;
+        }
+
+        for (int i = 0; i &lt; 4; ++i) {
+            int nx = curr.first + dx[i];
+            int ny = curr.second + dy[i];
+
+            if (nx &gt;= 0 &amp;&amp; nx &lt; n &amp;&amp; ny &gt;= 0 &amp;&amp; ny &lt; m &amp;&amp; maze[nx][ny] != &#x27;#&#x27; &amp;&amp; !visited[nx][ny]) {
+                visited[nx][ny] = true;
+                parent[{nx, ny}] = curr;
+                q.push({nx, ny});
+            }
+        }
+    }
+
+    return {};
+}
+
+struct AStarNode {
+    int f, g;
+    Point pt;
+
+    bool operator&gt;(const AStarNode&amp; other) const {
+        return f &gt; other.f;
+    }
+};
+
+vector&lt;Point&gt; astar(const vector&lt;string&gt;&amp; maze, Point start, Point goal) {
+    int n = maze.size();
+    int m = maze[0].size();
+
+    priority_queue&lt;AStarNode, vector&lt;AStarNode&gt;, greater&lt;AStarNode&gt;&gt; openList;
+    map&lt;Point, Point&gt; parent;
+    map&lt;Point, int&gt; gScore;
+
+    gScore[start] = 0;
+    openList.push({heuristic(start, goal), 0, start});
+
+    while (!openList.empty()) {
+        AStarNode topNode = openList.top();
+        openList.pop();
+
+        Point current = topNode.pt;
+        int g = topNode.g;
+
+        if (current == goal) {
+            vector&lt;Point&gt; path;
+            while (current != start) {
+                path.push_back(current);
+                current = parent[current];
+            }
+            path.push_back(start);
+            reverse(path.begin(), path.end());
+            return path;
+        }
+
+        if (g &gt; gScore[current]) continue;
+
+        for (int i = 0; i &lt; 4; ++i) {
+            int nx = current.first + dx[i];
+            int ny = current.second + dy[i];
+
+            if (nx &gt;= 0 &amp;&amp; nx &lt; n &amp;&amp; ny &gt;= 0 &amp;&amp; ny &lt; m &amp;&amp; maze[nx][ny] != &#x27;#&#x27;) {
+                Point neighbor = {nx, ny};
+                int tentative_g = g + 1;
+
+                if (gScore.find(neighbor) == gScore.end() || tentative_g &lt; gScore[neighbor]) {
+                    gScore[neighbor] = tentative_g;
+                    int f = tentative_g + heuristic(neighbor, goal);
+                    parent[neighbor] = current;
+                    openList.push({f, tentative_g, neighbor});
+                }
+            }
+        }
+    }
+
+    return {};
+}
+
+int main() {
+    cout &lt;&lt; &quot;Maze Navigation System (Static &amp; Dynamic)\n&quot;;
+    int rows, cols;
+    cout &lt;&lt; &quot;Enter number of rows: &quot;;
+    cin &gt;&gt; rows;
+    cout &lt;&lt; &quot;Enter number of columns: &quot;;
+    cin &gt;&gt; cols;
+
+    cout &lt;&lt; &quot;\nEnter maze row by row without space:\n&quot;;
+    cout &lt;&lt; &quot;Use S for Start, G for Goal, # for Wall, . for Free Path\n&quot;;
+
+    vector&lt;string&gt; maze(rows);
+    Point start = {-1, -1}, goal = {-1, -1};
+
+    for (int i = 0; i &lt; rows; ++i) {
+        cout &lt;&lt; &quot;Row &quot; &lt;&lt; (i + 1) &lt;&lt; &quot;: &quot;;
+        cin &gt;&gt; maze[i];
+        for (int j = 0; j &lt; cols &amp;&amp; j &lt; (int)maze[i].size(); ++j) {
+            if (maze[i][j] == &#x27;S&#x27;) start = {i, j};
+            if (maze[i][j] == &#x27;G&#x27;) goal = {i, j};
+        }
+    }
+
+    if (start.first == -1 || goal.first == -1) {
+        cout &lt;&lt; &quot;Error: Maze must contain Start (S) and Goal (G).\n&quot;;
+        return 0;
+    }
+
+    while (true) {
+        cout &lt;&lt; &quot;\nMenu:\n&quot;;
+        cout &lt;&lt; &quot;1. Solve using BFS\n&quot;;
+        cout &lt;&lt; &quot;2. Solve using A*\n&quot;;
+        cout &lt;&lt; &quot;3. Modify Maze (Dynamic)\n&quot;;
+        cout &lt;&lt; &quot;4. Exit\n&quot;;
+        cout &lt;&lt; &quot;Enter choice: &quot;;
+        int choice;
+        if (!(cin &gt;&gt; choice)) {
+            cin.clear();
+            cin.ignore(10000, &#x27;\n&#x27;);
+            cout &lt;&lt; &quot;Invalid choice!\n&quot;;
+            continue;
+        }
+
+        if (choice == 1) {
+            cout &lt;&lt; &quot;\nSolving with BFS...\n&quot;;
+            vector&lt;Point&gt; path = bfs(maze, start, goal);
+            if (!path.empty()) {
+                printMaze(maze, path);
+            } else {
+                cout &lt;&lt; &quot;No path found by BFS.\n&quot;;
+            }
+        } else if (choice == 2) {
+            cout &lt;&lt; &quot;\nSolving with A* Search...\n&quot;;
+            vector&lt;Point&gt; path = astar(maze, start, goal);
+            if (!path.empty()) {
+                printMaze(maze, path);
+            } else {
+                cout &lt;&lt; &quot;No path found by A*.\n&quot;;
+            }
+        } else if (choice == 3) {
+            int r, c;
+            char val;
+            cout &lt;&lt; &quot;\nModify Maze:\n&quot;;
+            cout &lt;&lt; &quot;Enter row index (0-based): &quot;;
+            cin &gt;&gt; r;
+            cout &lt;&lt; &quot;Enter col index (0-based): &quot;;
+            cin &gt;&gt; c;
+            cout &lt;&lt; &quot;Enter new value (# for wall, . for free): &quot;;
+            cin &gt;&gt; val;
+
+            if (r &gt;= 0 &amp;&amp; r &lt; rows &amp;&amp; c &gt;= 0 &amp;&amp; c &lt; cols) {
+                if (maze[r][c] != &#x27;S&#x27; &amp;&amp; maze[r][c] != &#x27;G&#x27;) {
+                    maze[r][c] = val;
+                    cout &lt;&lt; &quot;Updated Maze:\n&quot;;
+                    printMaze(maze, {});
+                } else {
+                    cout &lt;&lt; &quot;Cannot overwrite Start (S) or Goal (G) nodes.\n&quot;;
+                }
+            } else {
+                cout &lt;&lt; &quot;Invalid indices.\n&quot;;
+            }
+        } else if (choice == 4) {
+            cout &lt;&lt; &quot;Exiting program.\n&quot;;
+            break;
+        } else {
+            cout &lt;&lt; &quot;Invalid choice!\n&quot;;
+        }
+    }
+
+    return 0;
+}
+
+/*Maze Navigation System (Static &amp; Dynamic)
+
+Enter number of rows: 5
+Enter number of columns: 5
+
+Enter maze row by row without space:
+Use S for Start, G for Goal, # for Wall, . for Free Path
+
+Row 1: S....
+Row 2: .##..
+Row 3: ...#.
+Row 4: .#...
+Row 5: ....G
+Menu:
+1. Solve using BFS
+2. Solve using A*
+3. Modify Maze (Dynamic)
+4. Exit
+
+Enter choice: 1
+
+Solving with BFS...
+
+S * * * *
+. # # . *
+. . . # *
+. # . . *
+. . . . G
+
+Menu:
+1. Solve using BFS
+2. Solve using A*
+3. Modify Maze (Dynamic)
+4. Exit
+
+Enter choice: 2
+
+Solving with A* Search...
+
+S * * * *
+. # # . *
+. . . # *
+. # . . *
+. . . . G
+
+Menu:
+1. Solve using BFS
+2. Solve using A*
+3. Modify Maze (Dynamic)
+4. Exit
+
+Enter choice: 3
+
+Modify Maze:
+Enter row index (0-based): 0
+Enter col index (0-based): 2
+Enter new value (# for wall, . for free): #
+
+Updated Maze:
+S . # . .
+. # # . .
+. . . # .
+. # . . .
+. . . . G
+
+Enter choice: 1
+
+Solving with BFS...
+
+No path found by BFS.
+*/</code></pre>
+<div class="algorithm"><h3>Algorithm – AI Search: BFS and A*</h3><ol><li>Start and read maze dimensions and maze rows. Identify Start (S), Goal (G), walls (#) and free cells (.).</li><li>For BFS, place the start cell in a queue and mark it visited.</li><li>Remove the front cell, check whether it is the goal, and visit each valid unvisited neighbour while recording its parent.</li><li>When the goal is reached, reconstruct the path by following parent links from goal to start.</li><li>For A*, initialize gScore(start) = 0 and insert the start node into a priority queue with f = g + h, where h is Manhattan distance.</li><li>Repeatedly remove the node with the smallest f-score and update valid neighbours when a shorter g-score is found.</li><li>Reconstruct and display the path if the goal is reached; otherwise report that no path exists.</li><li>Allow the user to modify a non-start/non-goal maze cell and solve again. Stop when Exit is selected.</li></ol></div>
 <a class="toplink" href="#top">↑ Back to top</a>
 </section>
-<section class="program" id="algorithms"><div class="program-head"><div><span class="number">QUICK REVISION</span><h2>Algorithms for All 10 Practicals</h2></div></div><div class="algorithm"><p class="section-intro">Step-by-step logic corresponding to each program above.</p>
-<h3>Practical 01 – Searching and Sorting</h3><ol>
-<li>Create a structure to store each student&#x27;s ID, name and CGPA.</li>
-<li>Read student records and store them in an array.</li>
-<li>For linear search, compare the required ID with each record one by one.</li>
-<li>For binary search, first sort records by ID, then repeatedly check the middle record and discard half the range.</li>
-<li>For bubble sort, compare adjacent CGPAs and swap records when they are out of order.</li>
-<li>For selection sort, find the alphabetically smallest remaining name and place it at the current position.</li>
-<li>Display the records and stop.</li>
-</ol>
-<h3>Practical 02 – Stack – Infix to Postfix and Prefix</h3><ol>
-<li>Read the infix expression.</li>
-<li>Scan the expression from left to right; append operands directly to the output.</li>
-<li>Push opening brackets onto the operator stack.</li>
-<li>For an operator, pop higher-precedence operators (and equal-precedence left-associative operators) before pushing it.</li>
-<li>When a closing bracket is found, pop operators until the matching opening bracket.</li>
-<li>After scanning, pop all remaining operators to obtain postfix.</li>
-<li>For prefix, reverse the infix expression, interchange brackets, convert to postfix, then reverse the result.</li>
-</ol>
-<h3>Practical 03 – Circular Queue</h3><ol>
-<li>Initialize front, rear and count; count is zero initially.</li>
-<li>To enqueue, check whether count equals the queue capacity.</li>
-<li>If space exists, move rear circularly using (rear + 1) % SIZE, insert the item and increase count.</li>
-<li>To dequeue, check whether the queue is empty.</li>
-<li>If not empty, remove the front item, move front using (front + 1) % SIZE and decrease count.</li>
-<li>For display, print count elements starting at front, wrapping around the array.</li>
-</ol>
-<h3>Practical 04 – Binary Search Tree Operations</h3><ol>
-<li>Start with an empty root pointer.</li>
-<li>For insertion, compare the key with the current node and move left for smaller values or right for larger values until an empty position is found.</li>
-<li>For search, follow the same comparisons until the key is found or a null pointer is reached.</li>
-<li>For deletion, locate the node; remove it directly if it has zero or one child.</li>
-<li>If the node has two children, copy the smallest value from its right subtree and delete that successor.</li>
-<li>Use recursive traversal routines for inorder, preorder and postorder; use a queue for level-order traversal.</li>
-<li>Calculate height recursively; mirror by swapping each node&#x27;s left and right children.</li>
-</ol>
-<h3>Practical 05 – Minimum Spanning Tree – Prim&#x27;s and Kruskal&#x27;s</h3><ol>
-<li>Read the weighted undirected graph.</li>
-<li>Kruskal: sort all edges in non-decreasing order of weight.</li>
-<li>Initially place every vertex in a separate disjoint set.</li>
-<li>Scan edges in sorted order; select an edge only if its endpoints belong to different sets, then union those sets.</li>
-<li>Stop when n−1 edges have been selected.</li>
-<li>Prim: start from a chosen vertex and repeatedly select the minimum-weight edge connecting the visited set to an unvisited vertex.</li>
-<li>Continue until every vertex is included; the selected edges form the minimum spanning tree.</li>
-</ol>
-<h3>Practical 06 – Heap Sort</h3><ol>
-<li>Read the array and its size.</li>
-<li>Build a max heap by applying heapify from the last non-leaf node up to the root.</li>
-<li>The largest element is now at the root.</li>
-<li>Swap the root with the last element in the heap and reduce the heap size by one.</li>
-<li>Apply heapify to restore the max-heap property.</li>
-<li>Repeat until only one element remains; the array is sorted in ascending order.</li>
-</ol>
-<h3>Practical 07 – Divide and Conquer – Merge Sort</h3><ol>
-<li>Read the delivery times into an array.</li>
-<li>If the current subarray has zero or one element, it is already sorted.</li>
-<li>Divide the array into two halves at the middle index.</li>
-<li>Recursively apply merge sort to the left half and the right half.</li>
-<li>Merge the two sorted halves by repeatedly copying the smaller front element into a temporary array.</li>
-<li>Copy the merged values back into the original array.</li>
-<li>The complete array is now sorted by delivery time.</li>
-</ol>
-<h3>Practical 08 – Greedy Algorithm – Fractional Knapsack</h3><ol>
-<li>Read the value and weight of every item and the knapsack capacity.</li>
-<li>Calculate value/weight ratio for each item.</li>
-<li>Sort items in descending order of this ratio.</li>
-<li>Start with an empty knapsack and full remaining capacity.</li>
-<li>Take the complete next item if it fits; otherwise take only the fraction that fills the remaining capacity.</li>
-<li>Add the value of each selected whole or fractional item to the total.</li>
-<li>Stop when the knapsack is full or all items are considered.</li>
-</ol>
-<h3>Practical 09 – String Processing – Naive Pattern Matching</h3><ol>
-<li>Read the text string and the pattern string.</li>
-<li>Place the pattern at the first possible text position.</li>
-<li>Compare pattern characters with the corresponding text characters from left to right.</li>
-<li>If all pattern characters match, report the current starting index.</li>
-<li>Shift the pattern one position to the right, whether the previous alignment matched or not.</li>
-<li>Repeat until the pattern can no longer fit inside the text.</li>
-<li>If no match was reported, display that the pattern was not found.</li>
-</ol>
-<h3>Practical 10 – AI Search – Maze Navigation Using BFS and A*</h3><ol>
-<li>Represent the maze as a grid: 0 means open cell and 1 means wall.</li>
-<li>Choose a start cell and a goal cell; initialize movement in four directions.</li>
-<li>BFS: enqueue the start cell and mark it visited.</li>
-<li>Repeatedly dequeue a cell and enqueue each valid, unvisited neighbour while storing its parent.</li>
-<li>When the goal is reached, follow parent links backward and reverse the sequence to obtain the path.</li>
-<li>A*: maintain g-cost (distance so far) and prioritize each cell by f = g + h, where h is Manhattan distance to the goal.</li>
-<li>Update a neighbour whenever a lower g-cost is found; reconstruct the path from parent links when the goal is reached.</li>
-</ol>
-</div></section>
 </main>
-<footer class="wrap">DSA C++ Practicals · Built for learning, practical preparation and viva revision.</footer>
+<footer class="wrap">DSA C++ Practicals · 10 Programs · Made for learning and revision</footer>
 <script>
-async function copyCode(id, button) {
-  const text = document.getElementById(id).innerText;
-  const original = button.innerText;
-  try {
-    await navigator.clipboard.writeText(text);
-    button.innerText = "Copied!";
-  } catch (err) {
-    const area = document.createElement("textarea");
-    area.value = text; document.body.appendChild(area); area.select();
-    document.execCommand("copy"); area.remove(); button.innerText = "Copied!";
-  }
-  setTimeout(() => button.innerText = original, 1600);
+function copyCode(id, button) {
+    const code = document.getElementById(id).innerText;
+    const original = button.innerText;
+    const fallback = () => {
+        const area = document.createElement('textarea');
+        area.value = code;
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand('copy');
+        area.remove();
+        button.innerText = 'Copied!';
+        setTimeout(() => button.innerText = original, 1500);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(code).then(() => {
+            button.innerText = 'Copied!';
+            setTimeout(() => button.innerText = original, 1500);
+        }).catch(fallback);
+    } else fallback();
 }
 </script>
 </body>
