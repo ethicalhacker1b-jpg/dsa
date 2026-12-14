@@ -3,656 +3,346 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TSA Python Practical | 8 Programs</title>
+<meta name="description" content="Ten DSA practical programs in C++ with copyable source code and easy step-by-step algorithms.">
+<title>DSA C++ Practicals | 10 Programs</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1020;--panel:#151d32;--line:#293650;--text:#edf2ff;--muted:#aab7d0;--accent:#72a7ff;--green:#65d6a1}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
-header{padding:34px 20px 25px;background:linear-gradient(135deg,#172c50,#11182b);border-bottom:1px solid var(--line)}
-.wrap{max-width:1050px;margin:auto;padding:0 18px}h1{font-size:clamp(26px,5vw,40px);margin:0 0 7px}header p{margin:0;color:var(--muted)}
-nav{display:flex;flex-wrap:wrap;gap:9px;padding:18px 0 4px}
-nav a{color:#dbe8ff;text-decoration:none;background:#1b2942;border:1px solid var(--line);padding:7px 11px;border-radius:9px;font-size:13px}
-main{padding:22px 0 50px}.program{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:0 0 20px;overflow:hidden}
-.program-head{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 18px;border-bottom:1px solid var(--line)}
-.number{font-size:11px;letter-spacing:1.2px;color:var(--accent);font-weight:800}.program h2{font-size:19px;margin:3px 0 0}
-.copy-btn{border:0;border-radius:9px;background:var(--accent);color:#071225;font-weight:750;padding:10px 14px;cursor:pointer;white-space:nowrap}
-.copy-btn:hover{filter:brightness(1.08)}pre{margin:0;padding:18px;overflow:auto;max-height:600px;background:#090e19;color:#e4ecff;font:13px/1.55 Consolas,Monaco,monospace;tab-size:4}
-footer{text-align:center;color:var(--muted);padding:15px 0 35px;font-size:13px}
-@media(max-width:540px){.program-head{align-items:flex-start}.program h2{font-size:16px}.copy-btn{padding:9px 10px}}
+:root{color-scheme:dark;--bg:#0a1020;--panel:#141e33;--line:#2a3955;--text:#edf3ff;--muted:#aab8d0;--accent:#78aaff;--green:#68d6a5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:radial-gradient(ellipse at top,#142747 0,#0a1020 48%);color:var(--text);font:15px/1.6 system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}header{padding:38px 0 26px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,rgba(29,55,91,.92),rgba(13,22,41,.96))}h1{font-size:clamp(28px,5vw,43px);line-height:1.15;margin:0 0 10px;letter-spacing:-.7px}.subtitle{color:var(--muted);margin:0}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.stat{border:1px solid #405474;background:#172943;padding:6px 11px;border-radius:999px;color:#dce9ff;font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:9px;padding-top:22px}nav a{color:#e0ebff;text-decoration:none;background:#192b47;border:1px solid #354968;padding:8px 11px;border-radius:9px;font-size:13px;transition:.2s}nav a:hover{background:#28466e;border-color:var(--accent)}main{padding:26px 0 48px}.program{background:linear-gradient(145deg,#17233b,#111a2d);border:1px solid var(--line);border-radius:16px;margin:0 0 22px;overflow:hidden;box-shadow:0 12px 30px #0002}.program-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;border-bottom:1px solid var(--line)}.number{font-size:11px;letter-spacing:1.4px;color:var(--accent);font-weight:800}.program h2{font-size:20px;line-height:1.3;margin:4px 0 0}.copy-btn{border:0;border-radius:9px;background:var(--accent);color:#071326;font-weight:800;padding:10px 15px;cursor:pointer;white-space:nowrap}.copy-btn:hover{filter:brightness(1.1)}.code-label{padding:10px 20px 0;color:var(--muted);font-size:12px}pre{margin:0;padding:17px 20px 21px;overflow:auto;max-height:610px;background:#080e1a;color:#e5edff;font:13px/1.58 Consolas,Monaco,monospace;tab-size:4}code{font-family:inherit}.algorithm{padding:18px 20px 21px;border-top:1px solid var(--line);background:#101a2c}.algorithm h3{margin:0 0 12px;color:var(--green);font-size:17px}.algorithm ol{margin:0;padding-left:23px}.algorithm li{padding:3px 0 3px 4px;color:#d9e4f7}.section-intro{color:var(--muted);margin:0 0 18px}.toplink{display:inline-block;color:#bcd2ff;text-decoration:none;margin-top:14px;font-size:13px}footer{text-align:center;color:var(--muted);padding:10px 0 35px;font-size:13px}
+@media(max-width:600px){.wrap{padding:0 13px}.program-head{align-items:flex-start;padding:15px}.program h2{font-size:17px}pre{font-size:12px;padding:14px}.copy-btn{padding:9px 10px;font-size:12px}.algorithm{padding:15px}.stats{gap:7px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<h1>TSA Python Practical</h1>
-<p>Eight Python programs · Select a program and copy its code.</p>
-<nav>
-<a href="#program-01">01. Linear and Binary Search</a>
-<a href="#program-02">02. Selection and Bubble Sort</a>
-<a href="#program-03">03. Undo and Redo Using Stack</a>
-<a href="#program-04">04. Hash Table Using Linear Probing</a>
-<a href="#program-05">05. Hash Table Using Chaining</a>
-<a href="#program-06">06. Student Records Using Singly Linked List</a>
-<a href="#program-07">07. Binary Search Tree</a>
-<a href="#program-08">08. Graph Traversal Using BFS and DFS</a>
+<header id="top"><div class="wrap">
+<h1>DSA C++ Practicals</h1>
+<p class="subtitle">Ten practical programs · C++ source code · Easy algorithms for viva and revision</p>
+<div class="stats"><span class="stat">10 Programs</span><span class="stat">C++</span><span class="stat">Copy Code</span><span class="stat">Algorithms Included</span></div>
+<nav aria-label="Practical navigation">
+<a href="#program-01">01. Searching and Sorting</a>
+<a href="#program-02">02. Stack – Infix to Postfix and Prefix</a>
+<a href="#program-03">03. Circular Queue</a>
+<a href="#program-04">04. Binary Search Tree Operations</a>
+<a href="#program-05">05. Minimum Spanning Tree – Prim&#x27;s and Kruskal&#x27;s</a>
+<a href="#program-06">06. Heap Sort</a>
+<a href="#program-07">07. Divide and Conquer – Merge Sort</a>
+<a href="#program-08">08. Greedy Algorithm – Fractional Knapsack</a>
+<a href="#program-09">09. String Processing – Naive Pattern Matching</a>
+<a href="#program-10">10. AI Search – Maze Navigation Using BFS and A*</a>
+<a href="#algorithms">All Algorithms</a>
 </nav></div></header>
 <main class="wrap">
-
-    <section class="program" id="program-01">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 01</span><h2>Linear and Binary Search</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-01', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-01">customer_ids = [102, 205, 150, 123, 301, 110, 175]
-
-def linear_search(customer_ids, target_id):
-    for i in range(len(customer_ids)):
-        if customer_ids[i] == target_id:
-            return True
-    return False
-
-def binary_search(sorted_list, target_id):
-    low = 0
-    high = len(sorted_list) - 1
-
-    while low &lt;= high:
-        mid = (low + high) // 2
-
-        if sorted_list[mid] == target_id:
-            return True
-        elif sorted_list[mid] &lt; target_id:
-            low = mid + 1
-        else:
-            high = mid - 1
-
-    return False
-
-search_id = int(input(&quot;Enter Customer ID to search: &quot;))
-
-found_linear = linear_search(customer_ids, search_id)
-print(&quot;Linear Search: Found&quot; if found_linear else &quot;Linear Search: Not Found&quot;)
-
-sorted_ids = sorted(customer_ids)
-found_binary = binary_search(sorted_ids, search_id)
-print(&quot;Binary Search: Found&quot; if found_binary else &quot;Binary Search: Not Found&quot;)</code></pre>
-    </section>
-
-    <section class="program" id="program-02">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 02</span><h2>Selection and Bubble Sort</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-02', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-02">salary_list = [45000.0, 38000.5, 52000.75, 61000.0, 47000.0, 70000.0, 56000.0, 49000.5]
-
-def selection_sort(salary_list):
-    n = len(salary_list)
-
-    for i in range(n):
-        min_index = i
-
-        for j in range(i + 1, n):
-            if salary_list[j] &lt; salary_list[min_index]:
-                min_index = j
-
-        salary_list[i], salary_list[min_index] = salary_list[min_index], salary_list[i]
-
-    return salary_list
-
-sorted_salaries_selection = selection_sort(salary_list)
-print(&quot;Salaries after Selection Sort&quot;)
-print(sorted_salaries_selection)
-print(&quot;Top 5 salaries (Selection Sort):&quot;, sorted_salaries_selection[-5:][::-1])
-print()
-
-def bubble_sort(salary_list):
-    n = len(salary_list)
-
-    for i in range(n):
-        for j in range(0, n - i - 1):
-            if salary_list[j] &gt; salary_list[j + 1]:
-                salary_list[j], salary_list[j + 1] = salary_list[j + 1], salary_list[j]
-
-    return salary_list
-
-sorted_salaries_bubble = bubble_sort(salary_list.copy())
-print(&quot;Salaries after Bubble Sort&quot;)
-print(sorted_salaries_bubble)
-print(&quot;Top 5 salaries (Bubble Sort):&quot;, sorted_salaries_bubble[-5:][::-1])</code></pre>
-    </section>
-
-    <section class="program" id="program-03">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 03</span><h2>Undo and Redo Using Stack</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-03', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-03">class TextEditor:
-    def __init__(self):
-        self.document = &quot;&quot;
-        self.undo_stack = []
-        self.redo_stack = []
-
-    def make_change(self, change):
-        self.undo_stack.append(self.document)
-        self.document += change
-        self.redo_stack.clear()
-        print(&quot;\nChange made.&quot;)
-        self.display_state()
-
-    def undo_action(self):
-        if self.undo_stack:
-            self.redo_stack.append(self.document)
-            self.document = self.undo_stack.pop()
-            print(&quot;\nUndo performed.&quot;)
-        else:
-            print(&quot;\nNo more actions to undo.&quot;)
-        self.display_state()
-
-    def redo_action(self):
-        if self.redo_stack:
-            self.undo_stack.append(self.document)
-            self.document = self.redo_stack.pop()
-            print(&quot;\nRedo performed.&quot;)
-        else:
-            print(&quot;\nNo more actions to redo.&quot;)
-        self.display_state()
-
-    def display_state(self):
-        print(&quot;Current Document State: &#x27;&quot; + self.document + &quot;&#x27;&quot;)
-
-    def run_editor(self):
-        while True:
-            print(&quot;\n--- MENU ---&quot;)
-            print(&quot;1. Make a Change&quot;)
-            print(&quot;2. Undo&quot;)
-            print(&quot;3. Redo&quot;)
-            print(&quot;4. Display Document State&quot;)
-            print(&quot;5. Exit&quot;)
-
-            choice = input(&quot;Enter your choice: &quot;)
-
-            if choice == &#x27;1&#x27;:
-                change = input(&quot;Enter text to add: &quot;)
-                self.make_change(change)
-            elif choice == &#x27;2&#x27;:
-                self.undo_action()
-            elif choice == &#x27;3&#x27;:
-                self.redo_action()
-            elif choice == &#x27;4&#x27;:
-                self.display_state()
-            elif choice == &#x27;5&#x27;:
-                print(&quot;Exiting...&quot;)
-                break
-            else:
-                print(&quot;Invalid choice. Try again.&quot;)
-
-editor = TextEditor()
-editor.run_editor()</code></pre>
-    </section>
-
-    <section class="program" id="program-04">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 04</span><h2>Hash Table Using Linear Probing</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-04', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-04">class LinearProbingHashTable:
-    def __init__(self, size=10):
-        self.size = size
-        self.table = [None] * size
-        self.DELETED = &quot;&lt;DELETED&gt;&quot;
-
-    def hash_function(self, key):
-        return key % self.size
-
-    def insert(self, key):
-        index = self.hash_function(key)
-        original_index = index
-
-        while self.table[index] not in (None, self.DELETED):
-            if self.table[index] == key:
-                print(&quot;Key already exists.&quot;)
-                return
-
-            index = (index + 1) % self.size
-
-            if index == original_index:
-                print(&quot;Hash table is full.&quot;)
-                return
-
-        self.table[index] = key
-        print(&quot;Key inserted.&quot;)
-
-    def search(self, key):
-        index = self.hash_function(key)
-        original_index = index
-
-        while self.table[index] is not None:
-            if self.table[index] == key:
-                print(&quot;Key found at index&quot;, index)
-                return index
-
-            index = (index + 1) % self.size
-
-            if index == original_index:
-                break
-
-        print(&quot;Key not found.&quot;)
-        return None
-
-    def delete(self, key):
-        index = self.search(key)
-
-        if index is not None:
-            self.table[index] = self.DELETED
-            print(&quot;Key deleted.&quot;)
-
-    def display(self):
-        for i, key in enumerate(self.table):
-            print(i, &quot;:&quot;, key)
-
-
-ht = LinearProbingHashTable()
-
-ht.insert(10)
-ht.insert(20)
-ht.insert(30)
-ht.display()
-ht.search(20)
-ht.delete(20)
-ht.display()</code></pre>
-    </section>
-
-    <section class="program" id="program-05">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 05</span><h2>Hash Table Using Chaining</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-05', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-05">class ChainingHashTable:
-    def __init__(self, size=10):
-        self.size = size
-        self.table = [[] for _ in range(size)]
-
-    def hash_function(self, key):
-        return key % self.size
-
-    def insert(self, key):
-        index = self.hash_function(key)
-
-        if key in self.table[index]:
-            print(&quot;Key already exists.&quot;)
-            return
-
-        self.table[index].append(key)
-        print(&quot;Key inserted.&quot;)
-
-    def search(self, key):
-        index = self.hash_function(key)
-
-        if key in self.table[index]:
-            print(&quot;Key found at index&quot;, index)
-            return index
-
-        print(&quot;Key not found.&quot;)
-        return None
-
-    def delete(self, key):
-        index = self.hash_function(key)
-
-        if key in self.table[index]:
-            self.table[index].remove(key)
-            print(&quot;Key deleted.&quot;)
-        else:
-            print(&quot;Key not found.&quot;)
-
-    def display(self):
-        for i in range(self.size):
-            print(i, &quot;:&quot;, self.table[i])
-
-
-ht = ChainingHashTable()
-
-ht.insert(10)
-ht.insert(20)
-ht.insert(30)
-ht.display()
-ht.search(20)
-ht.delete(20)
-ht.display()</code></pre>
-    </section>
-
-    <section class="program" id="program-06">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 06</span><h2>Student Records Using Singly Linked List</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-06', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-06">class StudentNode:
-    def __init__(self, roll_no, name, marks):
-        self.roll_no = roll_no
-        self.name = name
-        self.marks = marks
-        self.next = None
-
-class StudentLinkedList:
-    def __init__(self):
-        self.head = None
-
-    def add_student(self, roll_no, name, marks):
-        new_node = StudentNode(roll_no, name, marks)
-
-        if self.head is None:
-            self.head = new_node
-        else:
-            current = self.head
-            while current.next:
-                current = current.next
-            current.next = new_node
-
-        print(&quot;Student record added.&quot;)
-
-    def delete_student(self, roll_no):
-        current = self.head
-        prev = None
-
-        while current:
-            if current.roll_no == roll_no:
-                if prev:
-                    prev.next = current.next
-                else:
-                    self.head = current.next
-
-                print(&quot;Student record deleted.&quot;)
-                return
-
-            prev = current
-            current = current.next
-
-        print(&quot;Student not found.&quot;)
-
-    def update_student(self, roll_no, new_name, new_marks):
-        current = self.head
-
-        while current:
-            if current.roll_no == roll_no:
-                current.name = new_name
-                current.marks = new_marks
-                print(&quot;Student record updated.&quot;)
-                return
-
-            current = current.next
-
-        print(&quot;Student not found.&quot;)
-
-    def search_student(self, roll_no):
-        current = self.head
-
-        while current:
-            if current.roll_no == roll_no:
-                print(f&quot;Found: Roll No: {current.roll_no}, Name: {current.name}, Marks: {current.marks}&quot;)
-                return
-
-            current = current.next
-
-        print(&quot;Student not found.&quot;)
-
-    def display_students(self, sort_by=&quot;roll_no&quot;, ascending=True):
-        students = []
-        current = self.head
-
-        while current:
-            students.append((current.roll_no, current.name, current.marks))
-            current = current.next
-
-        if sort_by == &quot;roll_no&quot;:
-            students.sort(key=lambda x: x[0], reverse=not ascending)
-        elif sort_by == &quot;marks&quot;:
-            students.sort(key=lambda x: x[2], reverse=not ascending)
-
-        if not students:
-            print(&quot;No records to display.&quot;)
-            return
-
-        print(&quot;\nStudent Records:&quot;)
-        for s in students:
-            print(f&quot;Roll No: {s[0]}, Name: {s[1]}, Marks: {s[2]}&quot;)
-
-def menu():
-    system = StudentLinkedList()
-
-    while True:
-        print(&quot;\n--- Student Record Management Menu ---&quot;)
-        print(&quot;1. Add Student&quot;)
-        print(&quot;2. Delete Student&quot;)
-        print(&quot;3. Update Student&quot;)
-        print(&quot;4. Search Student&quot;)
-        print(&quot;5. Display All Students&quot;)
-        print(&quot;6. Exit&quot;)
-
-        choice = input(&quot;Enter your choice (1-6): &quot;)
-
-        if choice == &#x27;1&#x27;:
-            roll = int(input(&quot;Enter Roll No: &quot;))
-            name = input(&quot;Enter Name: &quot;)
-            marks = int(input(&quot;Enter Marks: &quot;))
-            system.add_student(roll, name, marks)
-
-        elif choice == &#x27;2&#x27;:
-            roll = int(input(&quot;Enter Roll No to Delete: &quot;))
-            system.delete_student(roll)
-
-        elif choice == &#x27;3&#x27;:
-            roll = int(input(&quot;Enter Roll No to Update: &quot;))
-            name = input(&quot;Enter New Name: &quot;)
-            marks = int(input(&quot;Enter New Marks: &quot;))
-            system.update_student(roll, name, marks)
-
-        elif choice == &#x27;4&#x27;:
-            roll = int(input(&quot;Enter Roll No to Search: &quot;))
-            system.search_student(roll)
-
-        elif choice == &#x27;5&#x27;:
-            sort_key = input(&quot;Sort by &#x27;roll_no&#x27; or &#x27;marks&#x27;: &quot;).strip()
-            order = input(&quot;Order &#x27;asc&#x27; or &#x27;desc&#x27;: &quot;).strip()
-            ascending = True if order == &#x27;asc&#x27; else False
-            system.display_students(sort_by=sort_key, ascending=ascending)
-
-        elif choice == &#x27;6&#x27;:
-            print(&quot;Exiting Student Record Management System.&quot;)
-            break
-
-        else:
-            print(&quot;Invalid choice. Try again.&quot;)
-
-menu()</code></pre>
-    </section>
-
-    <section class="program" id="program-07">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 07</span><h2>Binary Search Tree</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-07', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-07">class Node:
-    def __init__(self, data):
-        self.data = data
-        self.left = None
-        self.right = None
-
-def insert(root, data):
-    if root is None:
-        return Node(data)
-
-    if data &lt; root.data:
-        root.left = insert(root.left, data)
-    elif data &gt; root.data:
-        root.right = insert(root.right, data)
-
-    return root
-
-def find_min(root):
-    current = root
-
-    while current.left is not None:
-        current = current.left
-
-    return current
-
-def search(root, key):
-    if root is None:
-        return False
-
-    if root.data == key:
-        return True
-    elif key &lt; root.data:
-        return search(root.left, key)
-    else:
-        return search(root.right, key)
-
-def delete(root, key):
-    if root is None:
-        return root
-
-    if key &lt; root.data:
-        root.left = delete(root.left, key)
-    elif key &gt; root.data:
-        root.right = delete(root.right, key)
-    else:
-        if root.left is None and root.right is None:
-            return None
-        elif root.left is None:
-            return root.right
-        elif root.right is None:
-            return root.left
-        else:
-            temp = find_min(root.right)
-            root.data = temp.data
-            root.right = delete(root.right, temp.data)
-
-    return root
-
-def display(root):
-    if root is not None:
-        display(root.left)
-        print(root.data, end=&quot; &quot;)
-        display(root.right)
-
-root = None
-values = [50, 30, 70, 20, 40, 60, 80]
-
-for value in values:
-    root = insert(root, value)
-
-print(&quot;BST (Inorder):&quot;)
-display(root)
-
-key = 40
-if search(root, key):
-    print(f&quot;\n{key} is found in the BST.&quot;)
-else:
-    print(f&quot;\n{key} is not found in the BST.&quot;)
-
-key = 30
-root = delete(root, key)
-
-print(f&quot;\nBST after deleting {key}:&quot;)
-display(root)
-print()</code></pre>
-    </section>
-
-    <section class="program" id="program-08">
-      <div class="program-head">
-        <div><span class="number">PROGRAM 08</span><h2>Graph Traversal Using BFS and DFS</h2></div>
-        <button class="copy-btn" onclick="copyCode('code-08', this)">Copy Code</button>
-      </div>
-      <pre><code id="code-08">from collections import deque
-
-locations = [&#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;, &#x27;D&#x27;]
-location_index = {name: idx for idx, name in enumerate(locations)}
-
-adj_matrix = [
-    [0, 1, 1, 0],
-    [1, 0, 0, 1],
-    [1, 0, 0, 1],
-    [0, 1, 1, 0]
-]
-
-def dfs_matrix(start):
-    visited = [False] * len(locations)
-    result = []
-
-    def dfs(node):
-        visited[node] = True
-        result.append(locations[node])
-
-        for neighbor in range(len(adj_matrix)):
-            if adj_matrix[node][neighbor] == 1 and not visited[neighbor]:
-                dfs(neighbor)
-
-    dfs(location_index[start])
-    return result
-
-adj_list = {
-    &#x27;A&#x27;: [&#x27;B&#x27;, &#x27;C&#x27;],
-    &#x27;B&#x27;: [&#x27;A&#x27;, &#x27;D&#x27;],
-    &#x27;C&#x27;: [&#x27;A&#x27;, &#x27;D&#x27;],
-    &#x27;D&#x27;: [&#x27;B&#x27;, &#x27;C&#x27;]
+<section class="program" id="program-01">
+<div class="program-head">
+<div><span class="number">PRACTICAL 01</span><h2>Searching and Sorting</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-01',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-01">#include &lt;iostream&gt;
+#include &lt;cstring&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+struct Student { int id; char name[50]; float cgpa; };
+Student students[100]; int studentCount = 0;
+void addStudent() {
+    if (studentCount == 100) { cout &lt;&lt; &quot;List is full.\\n&quot;; return; }
+    cout &lt;&lt; &quot;Enter ID, name and CGPA: &quot;;
+    cin &gt;&gt; students[studentCount].id &gt;&gt; ws;
+    cin.getline(students[studentCount].name, 50);
+    cin &gt;&gt; students[studentCount].cgpa; studentCount++;
 }
-
-def bfs_list(start):
-    visited = set()
-    queue = deque([start])
-    result = []
-
-    while queue:
-        node = queue.popleft()
-
-        if node not in visited:
-            visited.add(node)
-            result.append(node)
-
-            for neighbor in adj_list[node]:
-                if neighbor not in visited:
-                    queue.append(neighbor)
-
-    return result
-
-def menu():
-    print(&quot;\n===== Menu =====&quot;)
-    print(&quot;1. DFS&quot;)
-    print(&quot;2. BFS&quot;)
-    print(&quot;3. Exit&quot;)
-
-while True:
-    menu()
-    choice = input(&quot;Enter your choice: &quot;)
-
-    if choice == &#x27;1&#x27;:
-        start_location = &#x27;A&#x27;
-        dfs_result = dfs_matrix(start_location)
-        print(&quot;DFS Traversal (using adjacency matrix):&quot;, dfs_result)
-
-    elif choice == &#x27;2&#x27;:
-        start_location = &#x27;A&#x27;
-        bfs_result = bfs_list(start_location)
-        print(&quot;BFS Traversal (using adjacency list):&quot;, bfs_result)
-
-    elif choice == &#x27;3&#x27;:
-        break
-
-    else:
-        print(&quot;Invalid choice&quot;)</code></pre>
-    </section>
+void display() {
+    for (int i=0;i&lt;studentCount;i++) cout &lt;&lt; students[i].id &lt;&lt; &quot;  &quot; &lt;&lt; students[i].name &lt;&lt; &quot;  &quot; &lt;&lt; students[i].cgpa &lt;&lt; &#x27;\\n&#x27;;
+}
+void linearSearch(int key) {
+    for (int i=0;i&lt;studentCount;i++) if (students[i].id==key) { cout &lt;&lt; &quot;Found: &quot; &lt;&lt; students[i].name &lt;&lt; &#x27;\\n&#x27;; return; }
+    cout &lt;&lt; &quot;Student not found\\n&quot;;
+}
+void binarySearch(int key) {
+    sort(students, students+studentCount, [](Student a, Student b){return a.id&lt;b.id;});
+    int l=0, r=studentCount-1;
+    while(l&lt;=r) { int m=l+(r-l)/2; if(students[m].id==key){cout&lt;&lt;&quot;Found: &quot;&lt;&lt;students[m].name&lt;&lt;&#x27;\\n&#x27;;return;} if(students[m].id&lt;key)l=m+1;else r=m-1; }
+    cout &lt;&lt; &quot;Student not found\\n&quot;;
+}
+void bubbleSortCGPA() {
+    for(int i=0;i&lt;studentCount-1;i++) for(int j=0;j&lt;studentCount-i-1;j++) if(students[j].cgpa&gt;students[j+1].cgpa) swap(students[j],students[j+1]);
+}
+void selectionSortName() {
+    for(int i=0;i&lt;studentCount-1;i++){int mn=i;for(int j=i+1;j&lt;studentCount;j++)if(strcmp(students[j].name,students[mn].name)&lt;0)mn=j;swap(students[i],students[mn]);}
+}
+int main(){int ch,key;do{cout&lt;&lt;&quot;\\n1.Add 2.Display 3.Linear Search 4.Binary Search 5.Sort CGPA 6.Sort Name 0.Exit\\nChoice: &quot;;cin&gt;&gt;ch;
+ switch(ch){case 1:addStudent();break;case 2:display();break;case 3:cout&lt;&lt;&quot;ID: &quot;;cin&gt;&gt;key;linearSearch(key);break;case 4:cout&lt;&lt;&quot;ID: &quot;;cin&gt;&gt;key;binarySearch(key);break;case 5:bubbleSortCGPA();display();break;case 6:selectionSortName();display();break;}}
+ while(ch!=0);return 0;}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-02">
+<div class="program-head">
+<div><span class="number">PRACTICAL 02</span><h2>Stack – Infix to Postfix and Prefix</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-02',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-02">#include &lt;iostream&gt;
+#include &lt;stack&gt;
+#include &lt;algorithm&gt;
+#include &lt;cctype&gt;
+using namespace std;
+int prec(char c){if(c==&#x27;^&#x27;)return 3;if(c==&#x27;*&#x27;||c==&#x27;/&#x27;)return 2;if(c==&#x27;+&#x27;||c==&#x27;-&#x27;)return 1;return 0;}
+bool rightAssoc(char c){return c==&#x27;^&#x27;;}
+string toPostfix(const string&amp; s){stack&lt;char&gt; st;string out;
+ for(char c:s){if(isalnum((unsigned char)c))out+=c;else if(c==&#x27;(&#x27;)st.push(c);else if(c==&#x27;)&#x27;){while(!st.empty()&amp;&amp;st.top()!=&#x27;(&#x27;){out+=st.top();st.pop();}if(!st.empty())st.pop();}
+ else if(c==&#x27;+&#x27;||c==&#x27;-&#x27;||c==&#x27;*&#x27;||c==&#x27;/&#x27;||c==&#x27;^&#x27;){while(!st.empty()&amp;&amp;st.top()!=&#x27;(&#x27;&amp;&amp;(prec(st.top())&gt;prec(c)||(prec(st.top())==prec(c)&amp;&amp;!rightAssoc(c)))){out+=st.top();st.pop();}st.push(c);}}
+ while(!st.empty()){if(st.top()!=&#x27;(&#x27;)out+=st.top();st.pop();}return out;}
+string toPrefix(string s){reverse(s.begin(),s.end());for(char &amp;c:s){if(c==&#x27;(&#x27;)c=&#x27;)&#x27;;else if(c==&#x27;)&#x27;)c=&#x27;(&#x27;;}
+ string p=toPostfix(s);reverse(p.begin(),p.end());return p;}
+int main(){string exp;cout&lt;&lt;&quot;Enter infix expression (single-letter/digit operands): &quot;;cin&gt;&gt;exp;cout&lt;&lt;&quot;Postfix: &quot;&lt;&lt;toPostfix(exp)&lt;&lt;&#x27;\\n&#x27;;cout&lt;&lt;&quot;Prefix: &quot;&lt;&lt;toPrefix(exp)&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-03">
+<div class="program-head">
+<div><span class="number">PRACTICAL 03</span><h2>Circular Queue</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-03',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-03">#include &lt;iostream&gt;
+using namespace std;
+const int SIZE=5;
+class CircularQueue{int q[SIZE],front,rear,count;
+public:CircularQueue():front(0),rear(-1),count(0){}
+ bool isEmpty(){return count==0;} bool isFull(){return count==SIZE;}
+ void enqueue(int x){if(isFull()){cout&lt;&lt;&quot;Queue is full\\n&quot;;return;}rear=(rear+1)%SIZE;q[rear]=x;count++;cout&lt;&lt;x&lt;&lt;&quot; inserted\\n&quot;;}
+ void dequeue(){if(isEmpty()){cout&lt;&lt;&quot;Queue is empty\\n&quot;;return;}cout&lt;&lt;q[front]&lt;&lt;&quot; removed\\n&quot;;front=(front+1)%SIZE;count--;}
+ void peek(){if(isEmpty())cout&lt;&lt;&quot;Queue is empty\\n&quot;;else cout&lt;&lt;&quot;Front: &quot;&lt;&lt;q[front]&lt;&lt;&#x27;\\n&#x27;;}
+ void display(){if(isEmpty()){cout&lt;&lt;&quot;Queue is empty\\n&quot;;return;}for(int i=0;i&lt;count;i++)cout&lt;&lt;q[(front+i)%SIZE]&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}
+};
+int main(){CircularQueue cq;int ch,x;do{cout&lt;&lt;&quot;\\n1.Enqueue 2.Dequeue 3.Peek 4.Display 0.Exit: &quot;;cin&gt;&gt;ch;switch(ch){case 1:cout&lt;&lt;&quot;Value: &quot;;cin&gt;&gt;x;cq.enqueue(x);break;case 2:cq.dequeue();break;case 3:cq.peek();break;case 4:cq.display();break;}}while(ch!=0);}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-04">
+<div class="program-head">
+<div><span class="number">PRACTICAL 04</span><h2>Binary Search Tree Operations</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-04',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-04">#include &lt;iostream&gt;
+#include &lt;queue&gt;
+using namespace std;
+struct Node{int data;Node *left,*right;Node(int v):data(v),left(nullptr),right(nullptr){}};
+Node* insert(Node* r,int x){if(!r)return new Node(x);if(x&lt;r-&gt;data)r-&gt;left=insert(r-&gt;left,x);else if(x&gt;r-&gt;data)r-&gt;right=insert(r-&gt;right,x);return r;}
+bool search(Node* r,int x){if(!r)return false;if(r-&gt;data==x)return true;return x&lt;r-&gt;data?search(r-&gt;left,x):search(r-&gt;right,x);}
+Node* minNode(Node* r){while(r&amp;&amp;r-&gt;left)r=r-&gt;left;return r;}
+Node* removeNode(Node* r,int x){if(!r)return nullptr;if(x&lt;r-&gt;data)r-&gt;left=removeNode(r-&gt;left,x);else if(x&gt;r-&gt;data)r-&gt;right=removeNode(r-&gt;right,x);else{if(!r-&gt;left){Node*t=r-&gt;right;delete r;return t;}if(!r-&gt;right){Node*t=r-&gt;left;delete r;return t;}Node*t=minNode(r-&gt;right);r-&gt;data=t-&gt;data;r-&gt;right=removeNode(r-&gt;right,t-&gt;data);}return r;}
+void inorder(Node*r){if(r){inorder(r-&gt;left);cout&lt;&lt;r-&gt;data&lt;&lt;&#x27; &#x27;;inorder(r-&gt;right);}}
+void preorder(Node*r){if(r){cout&lt;&lt;r-&gt;data&lt;&lt;&#x27; &#x27;;preorder(r-&gt;left);preorder(r-&gt;right);}}
+void postorder(Node*r){if(r){postorder(r-&gt;left);postorder(r-&gt;right);cout&lt;&lt;r-&gt;data&lt;&lt;&#x27; &#x27;;}}
+int height(Node*r){return r?1+max(height(r-&gt;left),height(r-&gt;right)):0;}
+void mirror(Node*r){if(r){swap(r-&gt;left,r-&gt;right);mirror(r-&gt;left);mirror(r-&gt;right);}}
+void levelOrder(Node*r){if(!r)return;queue&lt;Node*&gt;q;q.push(r);while(!q.empty()){Node*t=q.front();q.pop();cout&lt;&lt;t-&gt;data&lt;&lt;&#x27; &#x27;;if(t-&gt;left)q.push(t-&gt;left);if(t-&gt;right)q.push(t-&gt;right);}}
+int main(){Node*root=nullptr;int ch,x;do{cout&lt;&lt;&quot;\\n1.Insert 2.Search 3.Delete 4.Inorder 5.Preorder 6.Postorder 7.Height 8.Mirror 9.Level order 0.Exit: &quot;;cin&gt;&gt;ch;switch(ch){case 1:cout&lt;&lt;&quot;Value: &quot;;cin&gt;&gt;x;root=insert(root,x);break;case 2:cout&lt;&lt;&quot;Search value: &quot;;cin&gt;&gt;x;cout&lt;&lt;(search(root,x)?&quot;Found\\n&quot;:&quot;Not found\\n&quot;);break;case 3:cout&lt;&lt;&quot;Delete value: &quot;;cin&gt;&gt;x;root=removeNode(root,x);break;case 4:inorder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;case 5:preorder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;case 6:postorder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;case 7:cout&lt;&lt;&quot;Height: &quot;&lt;&lt;height(root)&lt;&lt;&#x27;\\n&#x27;;break;case 8:mirror(root);cout&lt;&lt;&quot;Tree mirrored\\n&quot;;break;case 9:levelOrder(root);cout&lt;&lt;&#x27;\\n&#x27;;break;}}while(ch!=0);}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-05">
+<div class="program-head">
+<div><span class="number">PRACTICAL 05</span><h2>Minimum Spanning Tree – Prim&#x27;s and Kruskal&#x27;s</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-05',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-05">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+#include &lt;climits&gt;
+using namespace std;
+struct Edge{int u,v,w;};
+int findSet(vector&lt;int&gt;&amp;p,int x){return p[x]==x?x:p[x]=findSet(p,p[x]);}
+void kruskal(int n,vector&lt;Edge&gt; e){sort(e.begin(),e.end(),[](Edge a,Edge b){return a.w&lt;b.w;});vector&lt;int&gt;p(n);for(int i=0;i&lt;n;i++)p[i]=i;int total=0,used=0;cout&lt;&lt;&quot;Kruskal edges:\\n&quot;;for(auto x:e){int a=findSet(p,x.u),b=findSet(p,x.v);if(a!=b){p[a]=b;cout&lt;&lt;x.u&lt;&lt;&quot; - &quot;&lt;&lt;x.v&lt;&lt;&quot; : &quot;&lt;&lt;x.w&lt;&lt;&#x27;\\n&#x27;;total+=x.w;if(++used==n-1)break;}}if(used!=n-1)cout&lt;&lt;&quot;Graph is disconnected\\n&quot;;else cout&lt;&lt;&quot;Total cost: &quot;&lt;&lt;total&lt;&lt;&#x27;\\n&#x27;;}
+void prim(vector&lt;vector&lt;int&gt;&gt;&amp;g,int n){vector&lt;int&gt;key(n,INT_MAX),parent(n,-1);vector&lt;bool&gt;used(n,false);key[0]=0;int total=0;for(int k=0;k&lt;n;k++){int u=-1;for(int i=0;i&lt;n;i++)if(!used[i]&amp;&amp;(u==-1||key[i]&lt;key[u]))u=i;if(u==-1||key[u]==INT_MAX){cout&lt;&lt;&quot;Graph is disconnected\\n&quot;;return;}used[u]=true;total+=key[u];for(int v=0;v&lt;n;v++)if(g[u][v]&amp;&amp;!used[v]&amp;&amp;g[u][v]&lt;key[v])key[v]=g[u][v],parent[v]=u;}cout&lt;&lt;&quot;Prim edges:\\n&quot;;for(int i=1;i&lt;n;i++)cout&lt;&lt;parent[i]&lt;&lt;&quot; - &quot;&lt;&lt;i&lt;&lt;&quot; : &quot;&lt;&lt;g[i][parent[i]]&lt;&lt;&#x27;\\n&#x27;;cout&lt;&lt;&quot;Total cost: &quot;&lt;&lt;total&lt;&lt;&#x27;\\n&#x27;;}
+int main(){int n,m;cout&lt;&lt;&quot;Number of vertices and edges: &quot;;cin&gt;&gt;n&gt;&gt;m;vector&lt;Edge&gt;e;vector&lt;vector&lt;int&gt;&gt;g(n,vector&lt;int&gt;(n));cout&lt;&lt;&quot;Enter edges (u v weight), vertices numbered 0 to n-1:\\n&quot;;for(int i=0;i&lt;m;i++){int u,v,w;cin&gt;&gt;u&gt;&gt;v&gt;&gt;w;e.push_back({u,v,w});g[u][v]=g[v][u]=w;}kruskal(n,e);prim(g,n);}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-06">
+<div class="program-head">
+<div><span class="number">PRACTICAL 06</span><h2>Heap Sort</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-06',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-06">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+void heapify(vector&lt;int&gt;&amp;a,int n,int i){int largest=i,l=2*i+1,r=2*i+2;if(l&lt;n&amp;&amp;a[l]&gt;a[largest])largest=l;if(r&lt;n&amp;&amp;a[r]&gt;a[largest])largest=r;if(largest!=i){swap(a[i],a[largest]);heapify(a,n,largest);}}
+void heapSort(vector&lt;int&gt;&amp;a){int n=a.size();for(int i=n/2-1;i&gt;=0;i--)heapify(a,n,i);for(int i=n-1;i&gt;0;i--){swap(a[0],a[i]);heapify(a,i,0);}}
+int main(){int n;cout&lt;&lt;&quot;Number of elements: &quot;;cin&gt;&gt;n;vector&lt;int&gt;a(n);cout&lt;&lt;&quot;Enter elements: &quot;;for(int&amp;x:a)cin&gt;&gt;x;heapSort(a);cout&lt;&lt;&quot;Sorted array: &quot;;for(int x:a)cout&lt;&lt;x&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-07">
+<div class="program-head">
+<div><span class="number">PRACTICAL 07</span><h2>Divide and Conquer – Merge Sort</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-07',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-07">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+void merge(vector&lt;int&gt;&amp;a,int l,int mid,int r){vector&lt;int&gt;temp;int i=l,j=mid+1;while(i&lt;=mid&amp;&amp;j&lt;=r){if(a[i]&lt;=a[j])temp.push_back(a[i++]);else temp.push_back(a[j++]);}while(i&lt;=mid)temp.push_back(a[i++]);while(j&lt;=r)temp.push_back(a[j++]);for(int k=0;k&lt;(int)temp.size();k++)a[l+k]=temp[k];}
+void mergeSort(vector&lt;int&gt;&amp;a,int l,int r){if(l&gt;=r)return;int mid=l+(r-l)/2;mergeSort(a,l,mid);mergeSort(a,mid+1,r);merge(a,l,mid,r);}
+int main(){int n;cout&lt;&lt;&quot;Number of delivery orders: &quot;;cin&gt;&gt;n;vector&lt;int&gt;time(n);cout&lt;&lt;&quot;Enter delivery times: &quot;;for(int&amp;x:time)cin&gt;&gt;x;mergeSort(time,0,n-1);cout&lt;&lt;&quot;Orders sorted by delivery time: &quot;;for(int x:time)cout&lt;&lt;x&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-08">
+<div class="program-head">
+<div><span class="number">PRACTICAL 08</span><h2>Greedy Algorithm – Fractional Knapsack</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-08',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-08">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+#include &lt;iomanip&gt;
+using namespace std;
+struct Item{double value,weight;};
+int main(){int n;double capacity;cout&lt;&lt;&quot;Number of items: &quot;;cin&gt;&gt;n;vector&lt;Item&gt;a(n);for(int i=0;i&lt;n;i++){cout&lt;&lt;&quot;Value and weight of item &quot;&lt;&lt;i+1&lt;&lt;&quot;: &quot;;cin&gt;&gt;a[i].value&gt;&gt;a[i].weight;}cout&lt;&lt;&quot;Knapsack capacity: &quot;;cin&gt;&gt;capacity;
+sort(a.begin(),a.end(),[](Item x,Item y){return x.value/x.weight&gt;y.value/y.weight;});double total=0;cout&lt;&lt;fixed&lt;&lt;setprecision(2);for(auto item:a){if(capacity&lt;=0)break;double take=min(1.0,capacity/item.weight);total+=take*item.value;capacity-=take*item.weight;cout&lt;&lt;&quot;Take &quot;&lt;&lt;take*100&lt;&lt;&quot;% of item (value &quot;&lt;&lt;item.value&lt;&lt;&quot;, weight &quot;&lt;&lt;item.weight&lt;&lt;&quot;)\\n&quot;;}cout&lt;&lt;&quot;Maximum value = &quot;&lt;&lt;total&lt;&lt;&#x27;\\n&#x27;;}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-09">
+<div class="program-head">
+<div><span class="number">PRACTICAL 09</span><h2>String Processing – Naive Pattern Matching</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-09',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-09">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+void naiveSearch(const string&amp; text,const string&amp; pattern){int n=text.size(),m=pattern.size(),matches=0;if(m==0){cout&lt;&lt;&quot;Empty pattern matches at index 0\\n&quot;;return;}for(int i=0;i&lt;=n-m;i++){int j=0;while(j&lt;m&amp;&amp;text[i+j]==pattern[j])j++;if(j==m){cout&lt;&lt;&quot;Pattern found at index &quot;&lt;&lt;i&lt;&lt;&#x27;\\n&#x27;;matches++;}}if(!matches)cout&lt;&lt;&quot;Pattern not found\\n&quot;;}
+int main(){string text,pattern;cout&lt;&lt;&quot;Enter text: &quot;;getline(cin,text);cout&lt;&lt;&quot;Enter pattern: &quot;;getline(cin,pattern);naiveSearch(text,pattern);}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="program-10">
+<div class="program-head">
+<div><span class="number">PRACTICAL 10</span><h2>AI Search – Maze Navigation Using BFS and A*</h2></div>
+<button class="copy-btn" type="button" onclick="copyCode('code-10',this)">Copy Code</button>
+</div>
+<div class="code-label">C++ source code</div>
+<pre><code id="code-10">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;queue&gt;
+#include &lt;cmath&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+struct Cell{int r,c;};
+const int N=5;int dr[]={-1,1,0,0},dc[]={0,0,-1,1};
+bool valid(int r,int c,vector&lt;vector&lt;int&gt;&gt;&amp;maze){return r&gt;=0&amp;&amp;r&lt;N&amp;&amp;c&gt;=0&amp;&amp;c&lt;N&amp;&amp;maze[r][c]==0;}
+void printPath(vector&lt;Cell&gt;path){if(path.empty()){cout&lt;&lt;&quot;No path found\\n&quot;;return;}for(auto p:path)cout&lt;&lt;&quot;(&quot;&lt;&lt;p.r&lt;&lt;&quot;,&quot;&lt;&lt;p.c&lt;&lt;&quot;) &quot;;cout&lt;&lt;&#x27;\\n&#x27;;}
+vector&lt;Cell&gt; bfs(vector&lt;vector&lt;int&gt;&gt;&amp;maze,Cell start,Cell goal){vector&lt;vector&lt;Cell&gt;&gt;par(N,vector&lt;Cell&gt;(N,{-1,-1}));vector&lt;vector&lt;bool&gt;&gt;vis(N,vector&lt;bool&gt;(N,false));queue&lt;Cell&gt;q;q.push(start);vis[start.r][start.c]=true;while(!q.empty()){Cell u=q.front();q.pop();if(u.r==goal.r&amp;&amp;u.c==goal.c)break;for(int k=0;k&lt;4;k++){int r=u.r+dr[k],c=u.c+dc[k];if(valid(r,c,maze)&amp;&amp;!vis[r][c])vis[r][c]=true,par[r][c]=u,q.push({r,c});}}vector&lt;Cell&gt;path;if(!vis[goal.r][goal.c])return path;for(Cell p=goal;!(p.r==start.r&amp;&amp;p.c==start.c);p=par[p.r][p.c])path.push_back(p);path.push_back(start);reverse(path.begin(),path.end());return path;}
+int heuristic(Cell a,Cell b){return abs(a.r-b.r)+abs(a.c-b.c);}
+vector&lt;Cell&gt; astar(vector&lt;vector&lt;int&gt;&gt;&amp;maze,Cell s,Cell goal){const int INF=1e9;vector&lt;vector&lt;int&gt;&gt;g(N,vector&lt;int&gt;(N,INF));vector&lt;vector&lt;Cell&gt;&gt;par(N,vector&lt;Cell&gt;(N,{-1,-1}));using State=pair&lt;int,Cell&gt;;struct Cmp{bool operator()(const State&amp;a,const State&amp;b)const{return a.first&gt;b.first;}};priority_queue&lt;State,vector&lt;State&gt;,Cmp&gt;pq;g[s.r][s.c]=0;pq.push({heuristic(s,goal),s});while(!pq.empty()){Cell u=pq.top().second;pq.pop();if(u.r==goal.r&amp;&amp;u.c==goal.c)break;for(int k=0;k&lt;4;k++){int r=u.r+dr[k],c=u.c+dc[k];if(valid(r,c,maze)&amp;&amp;g[u.r][u.c]+1&lt;g[r][c]){g[r][c]=g[u.r][u.c]+1;par[r][c]=u;pq.push({g[r][c]+heuristic({r,c},goal),{r,c}});}}}vector&lt;Cell&gt;path;if(g[goal.r][goal.c]==INF)return path;for(Cell p=goal;!(p.r==s.r&amp;&amp;p.c==s.c);p=par[p.r][p.c])path.push_back(p);path.push_back(s);reverse(path.begin(),path.end());return path;}
+int main(){vector&lt;vector&lt;int&gt;&gt;maze={{0,0,1,0,0},{1,0,1,0,1},{0,0,0,0,0},{0,1,1,1,0},{0,0,0,0,0}};Cell start={0,0},goal={4,4};cout&lt;&lt;&quot;Maze (0=open, 1=wall):\\n&quot;;for(auto row:maze){for(int x:row)cout&lt;&lt;x&lt;&lt;&#x27; &#x27;;cout&lt;&lt;&#x27;\\n&#x27;;}cout&lt;&lt;&quot;BFS path: &quot;;printPath(bfs(maze,start,goal));cout&lt;&lt;&quot;A* path: &quot;;printPath(astar(maze,start,goal));}</code></pre>
+<a class="toplink" href="#top">↑ Back to top</a>
+</section>
+<section class="program" id="algorithms"><div class="program-head"><div><span class="number">QUICK REVISION</span><h2>Algorithms for All 10 Practicals</h2></div></div><div class="algorithm"><p class="section-intro">Step-by-step logic corresponding to each program above.</p>
+<h3>Practical 01 – Searching and Sorting</h3><ol>
+<li>Create a structure to store each student&#x27;s ID, name and CGPA.</li>
+<li>Read student records and store them in an array.</li>
+<li>For linear search, compare the required ID with each record one by one.</li>
+<li>For binary search, first sort records by ID, then repeatedly check the middle record and discard half the range.</li>
+<li>For bubble sort, compare adjacent CGPAs and swap records when they are out of order.</li>
+<li>For selection sort, find the alphabetically smallest remaining name and place it at the current position.</li>
+<li>Display the records and stop.</li>
+</ol>
+<h3>Practical 02 – Stack – Infix to Postfix and Prefix</h3><ol>
+<li>Read the infix expression.</li>
+<li>Scan the expression from left to right; append operands directly to the output.</li>
+<li>Push opening brackets onto the operator stack.</li>
+<li>For an operator, pop higher-precedence operators (and equal-precedence left-associative operators) before pushing it.</li>
+<li>When a closing bracket is found, pop operators until the matching opening bracket.</li>
+<li>After scanning, pop all remaining operators to obtain postfix.</li>
+<li>For prefix, reverse the infix expression, interchange brackets, convert to postfix, then reverse the result.</li>
+</ol>
+<h3>Practical 03 – Circular Queue</h3><ol>
+<li>Initialize front, rear and count; count is zero initially.</li>
+<li>To enqueue, check whether count equals the queue capacity.</li>
+<li>If space exists, move rear circularly using (rear + 1) % SIZE, insert the item and increase count.</li>
+<li>To dequeue, check whether the queue is empty.</li>
+<li>If not empty, remove the front item, move front using (front + 1) % SIZE and decrease count.</li>
+<li>For display, print count elements starting at front, wrapping around the array.</li>
+</ol>
+<h3>Practical 04 – Binary Search Tree Operations</h3><ol>
+<li>Start with an empty root pointer.</li>
+<li>For insertion, compare the key with the current node and move left for smaller values or right for larger values until an empty position is found.</li>
+<li>For search, follow the same comparisons until the key is found or a null pointer is reached.</li>
+<li>For deletion, locate the node; remove it directly if it has zero or one child.</li>
+<li>If the node has two children, copy the smallest value from its right subtree and delete that successor.</li>
+<li>Use recursive traversal routines for inorder, preorder and postorder; use a queue for level-order traversal.</li>
+<li>Calculate height recursively; mirror by swapping each node&#x27;s left and right children.</li>
+</ol>
+<h3>Practical 05 – Minimum Spanning Tree – Prim&#x27;s and Kruskal&#x27;s</h3><ol>
+<li>Read the weighted undirected graph.</li>
+<li>Kruskal: sort all edges in non-decreasing order of weight.</li>
+<li>Initially place every vertex in a separate disjoint set.</li>
+<li>Scan edges in sorted order; select an edge only if its endpoints belong to different sets, then union those sets.</li>
+<li>Stop when n−1 edges have been selected.</li>
+<li>Prim: start from a chosen vertex and repeatedly select the minimum-weight edge connecting the visited set to an unvisited vertex.</li>
+<li>Continue until every vertex is included; the selected edges form the minimum spanning tree.</li>
+</ol>
+<h3>Practical 06 – Heap Sort</h3><ol>
+<li>Read the array and its size.</li>
+<li>Build a max heap by applying heapify from the last non-leaf node up to the root.</li>
+<li>The largest element is now at the root.</li>
+<li>Swap the root with the last element in the heap and reduce the heap size by one.</li>
+<li>Apply heapify to restore the max-heap property.</li>
+<li>Repeat until only one element remains; the array is sorted in ascending order.</li>
+</ol>
+<h3>Practical 07 – Divide and Conquer – Merge Sort</h3><ol>
+<li>Read the delivery times into an array.</li>
+<li>If the current subarray has zero or one element, it is already sorted.</li>
+<li>Divide the array into two halves at the middle index.</li>
+<li>Recursively apply merge sort to the left half and the right half.</li>
+<li>Merge the two sorted halves by repeatedly copying the smaller front element into a temporary array.</li>
+<li>Copy the merged values back into the original array.</li>
+<li>The complete array is now sorted by delivery time.</li>
+</ol>
+<h3>Practical 08 – Greedy Algorithm – Fractional Knapsack</h3><ol>
+<li>Read the value and weight of every item and the knapsack capacity.</li>
+<li>Calculate value/weight ratio for each item.</li>
+<li>Sort items in descending order of this ratio.</li>
+<li>Start with an empty knapsack and full remaining capacity.</li>
+<li>Take the complete next item if it fits; otherwise take only the fraction that fills the remaining capacity.</li>
+<li>Add the value of each selected whole or fractional item to the total.</li>
+<li>Stop when the knapsack is full or all items are considered.</li>
+</ol>
+<h3>Practical 09 – String Processing – Naive Pattern Matching</h3><ol>
+<li>Read the text string and the pattern string.</li>
+<li>Place the pattern at the first possible text position.</li>
+<li>Compare pattern characters with the corresponding text characters from left to right.</li>
+<li>If all pattern characters match, report the current starting index.</li>
+<li>Shift the pattern one position to the right, whether the previous alignment matched or not.</li>
+<li>Repeat until the pattern can no longer fit inside the text.</li>
+<li>If no match was reported, display that the pattern was not found.</li>
+</ol>
+<h3>Practical 10 – AI Search – Maze Navigation Using BFS and A*</h3><ol>
+<li>Represent the maze as a grid: 0 means open cell and 1 means wall.</li>
+<li>Choose a start cell and a goal cell; initialize movement in four directions.</li>
+<li>BFS: enqueue the start cell and mark it visited.</li>
+<li>Repeatedly dequeue a cell and enqueue each valid, unvisited neighbour while storing its parent.</li>
+<li>When the goal is reached, follow parent links backward and reverse the sequence to obtain the path.</li>
+<li>A*: maintain g-cost (distance so far) and prioritize each cell by f = g + h, where h is Manhattan distance to the goal.</li>
+<li>Update a neighbour whenever a lower g-cost is found; reconstruct the path from parent links when the goal is reached.</li>
+</ol>
+</div></section>
 </main>
-<footer class="wrap">TSA Python Practical · Keep this page bookmarked on your permitted device.</footer>
+<footer class="wrap">DSA C++ Practicals · Built for learning, practical preparation and viva revision.</footer>
 <script>
-async function copyCode(id, button){
-  const code=document.getElementById(id).innerText;
-  try{
-    await navigator.clipboard.writeText(code);
-    button.textContent="Copied!";
-    setTimeout(()=>button.textContent="Copy Code",1400);
-  }catch(e){
-    const area=document.createElement("textarea");
-    area.value=code;document.body.appendChild(area);area.select();
-    document.execCommand("copy");area.remove();
-    button.textContent="Copied!";
-    setTimeout(()=>button.textContent="Copy Code",1400);
+async function copyCode(id, button) {
+  const text = document.getElementById(id).innerText;
+  const original = button.innerText;
+  try {
+    await navigator.clipboard.writeText(text);
+    button.innerText = "Copied!";
+  } catch (err) {
+    const area = document.createElement("textarea");
+    area.value = text; document.body.appendChild(area); area.select();
+    document.execCommand("copy"); area.remove(); button.innerText = "Copied!";
   }
+  setTimeout(() => button.innerText = original, 1600);
 }
 </script>
-</body></html>
+</body>
+</html>
